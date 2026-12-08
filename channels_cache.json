@@ -3,115 +3,115 @@
     "id": "3203312140",
     "slug": "livenow-from-fox",
     "name": "LiveNOW from FOX",
-    "logo": "https://images.vizio.com/api/imageid/6644614270757532527/320/180?quality=80",
+    "logo": "https://images.vizio.com/api/imageid/6644614270757532527/320/180?quality=80&scale=1.0",
     "url": "https://www.watchfreeplus.com/live-tv-channels/3203312140/livenow-from-fox",
     "description": "LIVE\u00a024/7. Always On. Raw & unfiltered breaking news,\u00a0live\u00a0events and stories from across the nation.",
-    "stream": "https://cdn-ue1-prod.tsv2.amagi.tv/linear/vizioAAAA-foxnewsnow-vizio/playlist.m3u8?did=905a1fcb-9981-4df8-8418-0231a845149f&us_privacy=1YNN&ifa_type=ppid&lmt=0&app_name=WatchFree%2B%20Web&app_bundle=www.watchfreeplus.com&url=www.watchfreeplus.com&dnt=0&coppa=0&device_make=chrome&w=1400&h=900&skip=0&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6Mzk4Mjg2OTcwMX0&ifa=905a1fcb-9981-4df8-8418-0231a845149f&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_model=Linux&language=en-US&ip=13.71.234.38&ap=0&ad_pos=7&mute=0&placement=1&content_id=93FoxNewsNow&content_livestream=1"
+    "stream": "https://cdn-ue1-prod.tsv2.amagi.tv/linear/vizioAAAA-foxnewsnow-vizio/playlist.m3u8?did=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&us_privacy=1YNN&ifa_type=ppid&lmt=0&app_name=watchfreeplus&app_bundle=vizio.watchfreeplus&url=watchfreeplus.com&dnt=0&coppa=0&device_make=Linux&w=1400&h=900&skip=0&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6Mzk4Mjg2OTcwMX0&ifa=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_model=Linux&language=en-US&ip=20.169.103.126&ap=0&ad_pos=7&mute=0&placement=1&content_id=93FoxNewsNow&content_livestream=1&vizio_network_name=web"
   },
   "3123029562": {
     "id": "3123029562",
     "slug": "newsmax2",
     "name": "Newsmax2",
-    "logo": "https://images.vizio.com/api/imageid/1656084728/320/180?quality=80",
+    "logo": "https://images.vizio.com/api/imageid/1656084728/320/180?quality=80&scale=1.0",
     "url": "https://www.watchfreeplus.com/live-tv-channels/3123029562/newsmax2",
     "description": "Newsmax2 is a 24/7 leading cable news channel with reporting from Washington, New York, Hollywood and across the U.S., focusing on politics, health, money, and more.",
-    "stream": "https://cdn-ue1-prod.tsv2.amagi.tv/linear/vizioAAAA-newsmax-vizio/playlist.m3u8?did=905a1fcb-9981-4df8-8418-0231a845149f&us_privacy=1YNN&ifa_type=ppid&lmt=0&app_name=WatchFree%2B%20Web&app_bundle=www.watchfreeplus.com&url=www.watchfreeplus.com&dnt=0&coppa=0&device_make=chrome&w=1400&h=900&skip=0&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6MzAwMTA4MjAwOH0&ifa=905a1fcb-9981-4df8-8418-0231a845149f&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_model=Linux&language=en-US&ip=13.71.234.38&ap=0&ad_pos=7&mute=0&placement=1&content_id=93NWSMX&content_genre=news&content_livestream=1"
+    "stream": "https://cdn-ue1-prod.tsv2.amagi.tv/linear/vizioAAAA-newsmax-vizio/playlist.m3u8?did=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&us_privacy=1YNN&ifa_type=ppid&lmt=0&app_name=watchfreeplus&app_bundle=vizio.watchfreeplus&url=watchfreeplus.com&dnt=0&coppa=0&device_make=Linux&w=1400&h=900&skip=0&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6MzAwMTA4MjAwOH0&ifa=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_model=Linux&language=en-US&ip=20.169.103.126&ap=0&ad_pos=7&mute=0&placement=1&content_id=93NWSMX&content_genre=news&content_livestream=1&vizio_network_name=web"
   },
   "3198752600": {
     "id": "3198752600",
     "slug": "real-americas-voice",
     "name": "Real America's Voice",
-    "logo": "https://images.vizio.com/api/imageid/7581918868874533353/320/180?quality=80",
+    "logo": "https://images.vizio.com/api/imageid/7581918868874533353/320/180?quality=80&scale=1.0",
     "url": "https://www.watchfreeplus.com/live-tv-channels/3198752600/real-americas-voice",
     "description": "The place for your news, your opinions and your voice... Its America's Voice!",
-    "stream": "https://cba95922.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQW1lcmljYXNWb2ljZV9ITFM/playlist.m3u8?ads.wurl_channel=419&ads.wurl_name=AmericasVoice&ads.coppa=0&ads.psid=905a1fcb-9981-4df8-8418-0231a845149f&ads.targetopt=0&ads.us_privacy=1YNN&ads.ifa_type=ppid&ads.lmt=0&ads.app_bundle=www.watchfreeplus.com&ads.app_name=WatchFree%2B%20Web&ads.url=www.watchfreeplus.com&ads.w=1400&ads.h=900&ads.device_make=chrome&ads.vizdartoken=eyJhdWQiOiI5OCIsIndmcGNpZCI6MzA5MjcwNzI3OH0&ifa=905a1fcb-9981-4df8-8418-0231a845149f&ifa_type=ppid&lmt=0&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_make=chrome&device_model=Linux&language=en-US&w=1400&h=900&app_bundle=www.watchfreeplus.com&app_name=WatchFree%2B%20Web&ip=13.71.234.38&ap=0&ad_pos=7&skip=0&mute=0&placement=1&content_id=98wurl_p1media_americasvoice_1&content_livestream=1&coppa=0&us_privacy=1YNN"
+    "stream": "https://cba95922.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQW1lcmljYXNWb2ljZV9ITFM/playlist.m3u8?ads.wurl_channel=419&ads.wurl_name=AmericasVoice&ads.coppa=0&ads.psid=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&ads.targetopt=0&ads.us_privacy=1YNN&ads.ifa_type=ppid&ads.lmt=0&ads.app_bundle=vizio.watchfreeplus&ads.app_name=watchfreeplus&ads.url=watchfreeplus.com&ads.w=1400&ads.h=900&ads.device_make=Linux&ads.vizdartoken=eyJhdWQiOiI5OCIsIndmcGNpZCI6MzA5MjcwNzI3OH0&ifa=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&ifa_type=ppid&lmt=0&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_make=Linux&device_model=Linux&language=en-US&w=1400&h=900&app_bundle=vizio.watchfreeplus&app_name=watchfreeplus&url=watchfreeplus.com&ip=20.169.103.126&ap=0&ad_pos=7&skip=0&mute=0&placement=1&content_id=98wurl_p1media_americasvoice_1&content_livestream=1&coppa=0&us_privacy=1YNN&vizio_network_name=web"
   },
   "3198752585": {
     "id": "3198752585",
     "slug": "oan-plus",
     "name": "OAN Plus",
-    "logo": "https://images.vizio.com/api/imageid/1646488871/320/180?quality=80",
+    "logo": "https://images.vizio.com/api/imageid/1646488871/320/180?quality=80&scale=1.0",
     "url": "https://www.watchfreeplus.com/live-tv-channels/3198752585/oan-plus",
     "description": "Tune in to OAN Encore for the nation's top prime-time political talk shows, investigative reports, and news.  Stay informed with OAN Encore.",
-    "stream": "https://cdn-ue1-prod.tsv2.amagi.tv/linear/vizioAAAA-oneamericanews-vizio/playlist.m3u8?did=905a1fcb-9981-4df8-8418-0231a845149f&us_privacy=1YNN&ifa_type=ppid&lmt=0&app_name=WatchFree%2B%20Web&app_bundle=www.watchfreeplus.com&url=www.watchfreeplus.com&dnt=0&coppa=0&device_make=chrome&w=1400&h=900&skip=0&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6Mjk2NzI4MTE3NH0&ifa=905a1fcb-9981-4df8-8418-0231a845149f&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_model=Linux&language=en-US&ip=13.71.234.38&ap=0&ad_pos=7&mute=0&placement=1&content_id=93OANENCORE&content_livestream=1"
+    "stream": "https://cdn-ue1-prod.tsv2.amagi.tv/linear/vizioAAAA-oneamericanews-vizio/playlist.m3u8?did=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&us_privacy=1YNN&ifa_type=ppid&lmt=0&app_name=watchfreeplus&app_bundle=vizio.watchfreeplus&url=watchfreeplus.com&dnt=0&coppa=0&device_make=Linux&w=1400&h=900&skip=0&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6Mjk2NzI4MTE3NH0&ifa=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_model=Linux&language=en-US&ip=20.169.103.126&ap=0&ad_pos=7&mute=0&placement=1&content_id=93OANENCORE&content_livestream=1&vizio_network_name=web"
   },
   "4192512658": {
     "id": "4192512658",
     "slug": "bbc-news",
     "name": "BBC News",
-    "logo": "https://images.vizio.com/api/imageid/1661292200/320/180?quality=80",
+    "logo": "https://images.vizio.com/api/imageid/1661292200/320/180?quality=80&scale=1.0",
     "url": "https://www.watchfreeplus.com/live-tv-channels/4192512658/bbc-news",
     "description": "The BBC\u2019s international news channel, live from London, Washington DC and Singapore bringing you breaking news and all the latest stories.",
-    "stream": "https://b638a299.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQkJDTmV3c19ITFM/playlist.m3u8?ads.wurl_channel=1655&ads.wurl_name=BBCNews&ads.coppa=0&ads.psid=905a1fcb-9981-4df8-8418-0231a845149f&ads.targetopt=0&ads.us_privacy=1YNN&ads.ifa_type=ppid&ads.lmt=0&ads.app_bundle=www.watchfreeplus.com&ads.app_name=WatchFree%2B%20Web&ads.url=www.watchfreeplus.com&ads.w=1400&ads.h=900&ads.device_make=chrome&ads.vizdartoken=eyJhdWQiOiI5OCIsIndmcGNpZCI6NDE5MjUxMjY1NX0&ifa=905a1fcb-9981-4df8-8418-0231a845149f&ifa_type=ppid&lmt=0&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_make=chrome&device_model=Linux&language=en-US&w=1400&h=900&app_bundle=www.watchfreeplus.com&app_name=WatchFree%2B%20Web&ip=13.71.234.38&ap=0&ad_pos=7&skip=0&mute=0&placement=1&content_id=98wurl_amcnetworks_bbcnews_1&content_livestream=1&coppa=0&us_privacy=1YNN"
+    "stream": "https://b638a299.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQkJDTmV3c19ITFM/playlist.m3u8?ads.wurl_channel=1655&ads.wurl_name=BBCNews&ads.coppa=0&ads.psid=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&ads.targetopt=0&ads.us_privacy=1YNN&ads.ifa_type=ppid&ads.lmt=0&ads.app_bundle=vizio.watchfreeplus&ads.app_name=watchfreeplus&ads.url=watchfreeplus.com&ads.w=1400&ads.h=900&ads.device_make=Linux&ads.vizdartoken=eyJhdWQiOiI5OCIsIndmcGNpZCI6NDE5MjUxMjY1NX0&ifa=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&ifa_type=ppid&lmt=0&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_make=Linux&device_model=Linux&language=en-US&w=1400&h=900&app_bundle=vizio.watchfreeplus&app_name=watchfreeplus&url=watchfreeplus.com&ip=20.169.103.126&ap=0&ad_pos=7&skip=0&mute=0&placement=1&content_id=98wurl_amcnetworks_bbcnews_1&content_livestream=1&coppa=0&us_privacy=1YNN&vizio_network_name=web"
   },
   "3768913734": {
     "id": "3768913734",
     "slug": "scripps-news",
     "name": "Scripps News",
-    "logo": "https://images.vizio.com/api/imageid/1640860479/320/180?quality=80",
+    "logo": "https://images.vizio.com/api/imageid/1640860479/320/180?quality=80&scale=1.0",
     "url": "https://www.watchfreeplus.com/live-tv-channels/3768913734/scripps-news",
     "description": "Live 24/7 news delivering objective, fact-based reporting that focuses on the 'why' of every story...giving viewers the context to understand the issues that matter most.",
-    "stream": "https://c58daada.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fU2NyaXBwc05ld3NfSExT/playlist.m3u8?ads.wurl_channel=1146&ads.wurl_name=ScrippsNews&ads.coppa=0&ads.psid=905a1fcb-9981-4df8-8418-0231a845149f&ads.targetopt=0&ads.us_privacy=1YNN&ads.ifa_type=ppid&ads.lmt=0&ads.app_bundle=www.watchfreeplus.com&ads.app_name=WatchFree%2B%20Web&ads.url=www.watchfreeplus.com&ads.w=1400&ads.h=900&ads.device_make=chrome&ads.vizdartoken=eyJhdWQiOiI5OCIsIndmcGNpZCI6Mzc2ODg0NzM4OX0&ifa=905a1fcb-9981-4df8-8418-0231a845149f&ifa_type=ppid&lmt=0&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_make=chrome&device_model=Linux&language=en-US&w=1400&h=900&app_bundle=www.watchfreeplus.com&app_name=WatchFree%2B%20Web&ip=13.71.234.38&ap=0&ad_pos=7&skip=0&mute=0&placement=1&content_id=98wurl_scripps_newsy_1&content_livestream=1&coppa=0&us_privacy=1YNN"
+    "stream": "https://c58daada.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fU2NyaXBwc05ld3NfSExT/playlist.m3u8?ads.wurl_channel=1146&ads.wurl_name=ScrippsNews&ads.coppa=0&ads.psid=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&ads.targetopt=0&ads.us_privacy=1YNN&ads.ifa_type=ppid&ads.lmt=0&ads.app_bundle=vizio.watchfreeplus&ads.app_name=watchfreeplus&ads.url=watchfreeplus.com&ads.w=1400&ads.h=900&ads.device_make=Linux&ads.vizio_network_name=web&ads.vizdartoken=eyJhdWQiOiI5OCIsIndmcGNpZCI6Mzc2ODg0NzM4OX0&ifa=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&ifa_type=ppid&lmt=0&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_make=Linux&device_model=Linux&language=en-US&w=1400&h=900&app_bundle=vizio.watchfreeplus&app_name=watchfreeplus&url=watchfreeplus.com&ip=20.169.103.126&ap=0&ad_pos=7&skip=0&mute=0&placement=1&content_id=98wurl_scripps_newsy_1&content_livestream=1&coppa=0&us_privacy=1YNN&vizio_network_name=web"
   },
   "3379357619": {
     "id": "3379357619",
     "slug": "usa-today",
     "name": "USA Today",
-    "logo": "https://images.vizio.com/api/imageid/1646848058/320/180?quality=80",
+    "logo": "https://images.vizio.com/api/imageid/1646848058/320/180?quality=80&scale=1.0",
     "url": "https://www.watchfreeplus.com/live-tv-channels/3379357619/usa-today",
     "description": "From the nation's news to heartwarming human moments, sports and pop culture, stay connected to the world around you with USA TODAY.",
-    "stream": "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00731-gannettcoinc-usatodaynews-vizious/playlist.m3u8?did=905a1fcb-9981-4df8-8418-0231a845149f&us_privacy=1YNN&ifa_type=ppid&lmt=0&app_name=WatchFree%2B%20Web&app_bundle=www.watchfreeplus.com&url=www.watchfreeplus.com&dnt=0&coppa=0&device_make=chrome&w=1400&h=900&skip=0&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6MzMzNzg3NzE0M30&ifa=905a1fcb-9981-4df8-8418-0231a845149f&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_model=Linux&language=en-US&ip=13.71.234.38&ap=0&ad_pos=7&mute=0&placement=1&content_id=93USATN&content_genre=news&content_livestream=1"
+    "stream": "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00731-gannettcoinc-usatodaynews-vizious/playlist.m3u8?did=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&us_privacy=1YNN&ifa_type=ppid&lmt=0&app_name=watchfreeplus&app_bundle=vizio.watchfreeplus&url=watchfreeplus.com&dnt=0&coppa=0&device_make=Linux&w=1400&h=900&skip=0&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6MzMzNzg3NzE0M30&ifa=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_model=Linux&language=en-US&ip=20.169.103.126&ap=0&ad_pos=7&mute=0&placement=1&content_id=93USATN&content_genre=news&content_livestream=1&vizio_network_name=web"
   },
   "4434376272": {
     "id": "4434376272",
     "slug": "breaking-news",
     "name": "Breaking News",
-    "logo": "https://images.vizio.com/api/imageid/1717219887/320/180?quality=80",
+    "logo": "https://images.vizio.com/api/imageid/1717219887/320/180?quality=80&scale=1.0",
     "url": "https://www.watchfreeplus.com/live-tv-channels/4434376272/breaking-news",
     "description": "All your news, in just twenty minutes. Featuring the most up-to-date stories from sources including CBS, CNN, CNBC, Bloomberg, Scripps and Reuters.",
-    "stream": "https://amg02703-amg02703c18-vizio-us-6423.playouts.now.amagi.tv/playlist/amg02703-leadstoryfast-leadstoryus-vizious/playlist.m3u8?app_name=WatchFree%2B%20Web&app_bundle=www.watchfreeplus.com&url=www.watchfreeplus.com&ifa_type=ppid&lmt=0&dnt=0&did=905a1fcb-9981-4df8-8418-0231a845149f&us_privacy=1YNN&coppa=0&skip=0&device_make=chrome&w=1400&h=900&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6NDQzMDA5MjYxNn0&ifa=905a1fcb-9981-4df8-8418-0231a845149f&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_model=Linux&language=en-US&ip=13.71.234.38&ap=0&ad_pos=7&mute=0&placement=1&content_id=93ldsus&content_livestream=1"
+    "stream": "https://amg02703-amg02703c18-vizio-us-6423.playouts.now.amagi.tv/playlist/amg02703-leadstoryfast-leadstoryus-vizious/playlist.m3u8?app_name=watchfreeplus&app_bundle=vizio.watchfreeplus&url=watchfreeplus.com&ifa_type=ppid&lmt=0&dnt=0&did=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&us_privacy=1YNN&coppa=0&skip=0&device_make=Linux&w=1400&h=900&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6NDQzMDA5MjYxNn0&ifa=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_model=Linux&language=en-US&ip=20.169.103.126&ap=0&ad_pos=7&mute=0&placement=1&content_id=93ldsus&content_livestream=1&vizio_network_name=web"
   },
   "4174562210": {
     "id": "4174562210",
     "slug": "reuters-60",
     "name": "Reuters 60",
-    "logo": "https://images.vizio.com/api/imageid/1725546167/320/180?quality=80",
+    "logo": "https://images.vizio.com/api/imageid/1725546167/320/180?quality=80&scale=1.0",
     "url": "https://www.watchfreeplus.com/live-tv-channels/4174562210/reuters-60",
     "description": "Everything you need to know from around the world in 60 minutes, with Reuters - the source for global trusted news.",
-    "stream": "https://amg00453-reuters-amg00453c1-vizio-us-2107.playouts.now.amagi.tv/playlist/amg00453-reuters-reuters-vizious/playlist.m3u8?did=905a1fcb-9981-4df8-8418-0231a845149f&us_privacy=1YNN&ifa_type=ppid&lmt=0&app_name=WatchFree%2B%20Web&app_bundle=www.watchfreeplus.com&url=www.watchfreeplus.com&dnt=0&coppa=0&device_make=chrome&w=1400&h=900&skip=0&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6NDE3Mjg5NTMyMH0&ifa=905a1fcb-9981-4df8-8418-0231a845149f&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_model=Linux&language=en-US&ip=13.71.234.38&ap=0&ad_pos=7&mute=0&placement=1&content_id=93reuters&content_livestream=1"
+    "stream": "https://amg00453-reuters-amg00453c1-vizio-us-2107.playouts.now.amagi.tv/playlist/amg00453-reuters-reuters-vizious/playlist.m3u8?did=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&us_privacy=1YNN&ifa_type=ppid&lmt=0&app_name=watchfreeplus&app_bundle=vizio.watchfreeplus&url=watchfreeplus.com&dnt=0&coppa=0&device_make=Linux&w=1400&h=900&skip=0&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6NDE3Mjg5NTMyMH0&ifa=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_model=Linux&language=en-US&ip=20.169.103.126&ap=0&ad_pos=7&mute=0&placement=1&content_id=93reuters&content_livestream=1&vizio_network_name=web"
   },
   "4639490512": {
     "id": "4639490512",
     "slug": "the-hill-tv",
     "name": "The Hill TV",
-    "logo": "https://images.vizio.com/api/imageid/1646848031/320/180?quality=80",
+    "logo": "https://images.vizio.com/api/imageid/1646848031/320/180?quality=80&scale=1.0",
     "url": "https://www.watchfreeplus.com/live-tv-channels/4639490512/the-hill-tv",
     "description": "The Hill TV bridges the political divide with actionable news and insights from Capitol Hill to Main Street.",
-    "stream": "https://linear-1178.frequency.stream/dist/vizio/1178/hls/master/playlist.m3u8?ads.did=905a1fcb-9981-4df8-8418-0231a845149f&ads.us_privacy=1YNN&ads.lmt=0&ads.ifa_type=ppid&vizdartoken=eyJhdWQiOiIxNDkiLCJ3ZnBjaWQiOjQ2MzczOTgwNjl9&ifa=905a1fcb-9981-4df8-8418-0231a845149f&ifa_type=ppid&lmt=0&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_make=chrome&device_model=Linux&language=en-US&w=1400&h=900&app_bundle=www.watchfreeplus.com&app_name=WatchFree%2B%20Web&ip=13.71.234.38&ap=0&ad_pos=7&skip=0&mute=0&placement=1&content_id=149station_1178&content_livestream=1&coppa=0&us_privacy=1YNN"
+    "stream": "https://linear-1178.frequency.stream/dist/vizio/1178/hls/master/playlist.m3u8?ads.did=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&ads.us_privacy=1YNN&ads.lmt=0&ads.ifa_type=ppid&vizdartoken=eyJhdWQiOiIxNDkiLCJ3ZnBjaWQiOjQ2MzczOTgwNjl9&ifa=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&ifa_type=ppid&lmt=0&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_make=Linux&device_model=Linux&language=en-US&w=1400&h=900&app_bundle=vizio.watchfreeplus&app_name=watchfreeplus&url=watchfreeplus.com&ip=20.169.103.126&ap=0&ad_pos=7&skip=0&mute=0&placement=1&content_id=149station_1178&content_livestream=1&coppa=0&us_privacy=1YNN&vizio_network_name=web"
   },
   "4615196224": {
     "id": "4615196224",
     "slug": "cnn-originals",
     "name": "CNN Originals",
-    "logo": "https://images.vizio.com/api/imageid/1736171639/320/180?quality=80",
+    "logo": "https://images.vizio.com/api/imageid/1736171639/320/180?quality=80&scale=1.0",
     "url": "https://www.watchfreeplus.com/live-tv-channels/4615196224/cnn-originals",
     "description": "Explore and enjoy acclaimed long-form content from the Emmy\u00ae and Peabody\u00ae award-winning CNN Originals Series library.",
-    "stream": "https://amg01918-cnnus-amg01918c2-vizio-us-9192.playouts.now.amagi.tv/playlist/amg01918-cnnus-cnnoriginals-vizious/playlist.m3u8?app_name=WatchFree%2B%20Web&app_bundle=www.watchfreeplus.com&url=www.watchfreeplus.com&ifa_type=ppid&lmt=0&dnt=0&did=905a1fcb-9981-4df8-8418-0231a845149f&us_privacy=1YNN&coppa=0&skip=0&device_make=chrome&w=1400&h=900&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6NDYwODcyODA5N30&ifa=905a1fcb-9981-4df8-8418-0231a845149f&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_model=Linux&language=en-US&ip=13.71.234.38&ap=0&ad_pos=7&mute=0&placement=1&content_id=93cnnor&content_livestream=1"
+    "stream": "https://amg01918-cnnus-amg01918c2-vizio-us-9192.playouts.now.amagi.tv/playlist/amg01918-cnnus-cnnoriginals-vizious/playlist.m3u8?app_name=watchfreeplus&app_bundle=vizio.watchfreeplus&url=watchfreeplus.com&ifa_type=ppid&lmt=0&dnt=0&did=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&us_privacy=1YNN&coppa=0&skip=0&device_make=Linux&w=1400&h=900&vizio_network_name=web&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6NDYwODcyODA5N30&ifa=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_model=Linux&language=en-US&ip=20.169.103.126&ap=0&ad_pos=7&mute=0&placement=1&content_id=93cnnor&content_livestream=1"
   },
   "4872535512": {
     "id": "4872535512",
     "slug": "valuetainment",
     "name": "Valuetainment",
-    "logo": "https://images.vizio.com/api/imageid/1736243458/320/180?quality=80",
+    "logo": "https://images.vizio.com/api/imageid/1736243458/320/180?quality=80&scale=1.0",
     "url": "https://www.watchfreeplus.com/live-tv-channels/4872535512/valuetainment",
     "description": "Valuetainment focuses on its mission to enlighten, entertain and empower current and future leaders around the world.",
-    "stream": "https://wurlvideoelephant.global.transmit.live/hls/69caeadcb02668b94c55d6df/playlist.m3u8?wurl_channel=2099&wurl_name=Valuetainment&coppa=0&rdid=905a1fcb-9981-4df8-8418-0231a845149f&dnt=0&pr=1YNN&ifatype=ppid&lmt=0&bundleid=www.watchfreeplus.com&appname=WatchFree%2B%20Web&domain=www.watchfreeplus.com&w=1400&h=900&make=chrome&ads.vizdartoken=eyJhdWQiOiI5OCIsIndmcGNpZCI6NDg3MjUzNTUwOX0&ifa=905a1fcb-9981-4df8-8418-0231a845149f&ifa_type=ppid&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_make=chrome&device_model=Linux&language=en-US&app_bundle=www.watchfreeplus.com&app_name=WatchFree%2B%20Web&ip=13.71.234.38&ap=0&ad_pos=7&skip=0&mute=0&placement=1&content_id=98wurl_videoelephant_limited_valuetainment_1&content_livestream=1&us_privacy=1YNN"
+    "stream": "https://wurlvideoelephant.global.transmit.live/hls/69caeadcb02668b94c55d6df/playlist.m3u8?wurl_channel=2099&wurl_name=Valuetainment&coppa=0&rdid=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&dnt=0&pr=1YNN&ifatype=ppid&lmt=0&bundleid=vizio.watchfreeplus&appname=watchfreeplus&domain=watchfreeplus.com&w=1400&h=900&make=Linux&vizio_network_name=web&ads.vizdartoken=eyJhdWQiOiI5OCIsIndmcGNpZCI6NDg3MjUzNTUwOX0&ifa=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&ifa_type=ppid&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_make=Linux&device_model=Linux&language=en-US&app_bundle=vizio.watchfreeplus&app_name=watchfreeplus&url=watchfreeplus.com&ip=20.169.103.126&ap=0&ad_pos=7&skip=0&mute=0&placement=1&content_id=98wurl_videoelephant_limited_valuetainment_1&content_livestream=1&us_privacy=1YNN"
   },
   "3456679038": {
     "id": "3456679038",
     "slug": "lifetime-holiday-movie-favorites",
     "name": "Lifetime Holiday Movie Favorites",
-    "logo": "https://images.vizio.com/api/imageid/4044902293964858231/320/180?quality=80",
+    "logo": "https://images.vizio.com/api/imageid/4044902293964858231/320/180?quality=80&scale=1.0",
     "url": "https://www.watchfreeplus.com/live-tv-channels/3456679038/lifetime-holiday-movie-favorites",
     "description": "Unwrap it all this season with Lifetime Holiday Movie Favorites, your 24/7 destination for festive movies and holiday cheer.",
     "stream": "https://5ee29b66.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fSG9saWRheU1vdmllRmF2b3JpdGVzYnlMaWZldGltZV9ITFM/playlist.m3u8?ads.wurl_channel=999&ads.wurl_name=HolidayMovieFavoritesbyLifetime&ads.coppa=0&ads.psid=905a1fcb-9981-4df8-8418-0231a845149f&ads.targetopt=0&ads.us_privacy=1YNN&ads.ifa_type=ppid&ads.lmt=0&ads.app_bundle=www.watchfreeplus.com&ads.app_name=WatchFree%2B%20Web&ads.url=www.watchfreeplus.com&ads.w=1400&ads.h=900&ads.device_make=chrome&ads.vizdartoken=eyJhdWQiOiI5OCIsIndmcGNpZCI6MzQ1NjY3OTAzMn0&ifa=905a1fcb-9981-4df8-8418-0231a845149f&ifa_type=ppid&lmt=0&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_make=chrome&device_model=Linux&language=en-US&w=1400&h=900&app_bundle=www.watchfreeplus.com&app_name=WatchFree%2B%20Web&ip=13.71.234.38&ap=0&ad_pos=7&skip=0&mute=0&placement=1&content_id=98wurl_aenetworks_holidaymoviefavorites_1&content_livestream=1&coppa=0&us_privacy=1YNN"
@@ -120,178 +120,178 @@
     "id": "3776715896",
     "slug": "free-romance-network",
     "name": "FREE Romance Network",
-    "logo": "https://images.vizio.com/api/imageid/1736242600/320/180?quality=80",
+    "logo": "https://images.vizio.com/api/imageid/1736242600/320/180?quality=80&scale=1.0",
     "url": "https://www.watchfreeplus.com/live-tv-channels/3776715896/free-romance-network",
     "description": "Celebrate the magic of falling in love, from chance encounters to heart melting connections.",
-    "stream": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00346-vizioinc-vizioromance-vizious/playlist.m3u8?did=37f37bf8-2ecb-4a71-84d7-17e7ed9f0072&us_privacy=1YNN&ifa_type=ppid&lmt=0&app_name=WatchFree%2B%20Web&app_bundle=www.watchfreeplus.com&url=www.watchfreeplus.com&dnt=0&coppa=0&device_make=chrome&w=1400&h=900&skip=0&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6Mzc3NTAxMDY1NH0&ifa=37f37bf8-2ecb-4a71-84d7-17e7ed9f0072&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_model=Linux&language=en-US&ip=172.183.157.186&ap=0&ad_pos=7&mute=0&placement=1&content_id=93VZROME&content_livestream=1"
+    "stream": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00346-vizioinc-vizioromance-vizious/playlist.m3u8?did=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&us_privacy=1YNN&ifa_type=ppid&lmt=0&app_name=watchfreeplus&app_bundle=vizio.watchfreeplus&url=watchfreeplus.com&dnt=0&coppa=0&device_make=Linux&w=1400&h=900&skip=0&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6Mzc3NTAxMDY1NH0&ifa=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_model=Linux&language=en-US&ip=20.169.103.126&ap=0&ad_pos=7&mute=0&placement=1&content_id=93VZROME&content_livestream=1&vizio_network_name=web"
   },
   "4151384051": {
     "id": "4151384051",
     "slug": "moviesphere",
     "name": "MovieSphere",
-    "logo": "https://images.vizio.com/api/imageid/1656320883/320/180?quality=80",
+    "logo": "https://images.vizio.com/api/imageid/1656320883/320/180?quality=80&scale=1.0",
     "url": "https://www.watchfreeplus.com/live-tv-channels/4151384051/moviesphere",
     "description": "Blockbuster Hits and Fan Favorites from Lionsgate\u2019s Acclaimed Library.",
-    "stream": "https://amg00353-lionsgatestudios-amg00353c2-vizio-us-801.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-moviesphere-vizious/playlist.m3u8?did=905a1fcb-9981-4df8-8418-0231a845149f&us_privacy=1YNN&ifa_type=ppid&lmt=0&app_name=WatchFree%2B%20Web&app_bundle=www.watchfreeplus.com&url=www.watchfreeplus.com&dnt=0&coppa=0&device_make=chrome&w=1400&h=900&skip=0&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6NDA5MDYwMDQwMn0&ifa=905a1fcb-9981-4df8-8418-0231a845149f&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_model=Linux&language=en-US&ip=13.71.234.38&ap=0&ad_pos=7&mute=0&placement=1&content_id=93MOVSP&content_livestream=1"
+    "stream": "https://amg00353-lionsgatestudios-amg00353c2-vizio-us-801.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-moviesphere-vizious/playlist.m3u8?did=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&us_privacy=1YNN&ifa_type=ppid&lmt=0&app_name=watchfreeplus&app_bundle=vizio.watchfreeplus&url=watchfreeplus.com&dnt=0&coppa=0&device_make=Linux&w=1400&h=900&skip=0&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6NDA5MDYwMDQwMn0&ifa=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_model=Linux&language=en-US&ip=20.169.103.126&ap=0&ad_pos=7&mute=0&placement=1&content_id=93MOVSP&content_livestream=1&vizio_network_name=web"
   },
   "3103581899": {
     "id": "3103581899",
     "slug": "filmrise-free-movies",
     "name": "FilmRise Free Movies",
-    "logo": "https://images.vizio.com/api/imageid/1736242695/320/180?quality=80",
+    "logo": "https://images.vizio.com/api/imageid/1736242695/320/180?quality=80&scale=1.0",
     "url": "https://www.watchfreeplus.com/live-tv-channels/3103581899/filmrise-free-movies",
     "description": "Catch film stars like Matthew McConaughey, Charlize Theron, Zac Efron and more in our massive selection of free blockbusters.",
-    "stream": "https://dp86zvvitxks3.cloudfront.net/10901/88885512/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=88885512&ads.xumo_streamId=88885512&ads.channelId=88885512&ads.supply_id=10233&withResolution=true&ads.csid=viziowatchfree_us_filmrisefreemovies_ssai&ads.caid=FilmRiseFreeMovies&ads._fw_coppa=0&ads._fw_content_category=IAB1-5&ads._fw_content_genre=Entertainment%2CDrama%2CGD&ads._fw_content_language=en&ads._fw_content_rating=tv-14&ads._fw_h_x_country=US&ads.xumo_contentId=260&ads.xumo_contentName=FilmRiseFreeMovies&ads.xumo_providerId=260&ads.xumo_providerName=FilmRise&ads.xumo_channelName=FilmRiseFreeMovies&ads._fw_content_programmer_brand=FilmRiseFreeMovies&ads.xumo_adsystem=mediatailor&ads.tpcl=MIDROLL&ads.channelName=FilmRiseFreeMovies&ads.xumo_imdb_genre=&ads.amznslotId=&ads.xumo_platform=viziowatchfree&ads._fw_player_width=1400&ads._fw_player_height=900&ads._fw_is_lat=0&ads._fw_us_privacy=1YNN&ads._fw_app_bundle=www.watchfreeplus.com&ads._fw_deviceMake=chrome&ads._fw_device_model=Linux&ads.domain=www.watchfreeplus.com&ads.appName=WatchFree%2B%20Web&ads.xumo_ifa=905a1fcb-9981-4df8-8418-0231a845149f&ads.xumo_ifaType=ppid&ads.vizdartoken=eyJhdWQiOiI5NiIsIndmcGNpZCI6MjkyMDk1NjY0MX0&ifa=905a1fcb-9981-4df8-8418-0231a845149f&ifa_type=ppid&lmt=0&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_make=chrome&device_model=Linux&language=en-US&w=1400&h=900&app_bundle=www.watchfreeplus.com&app_name=WatchFree%2B%20Web&ip=13.71.234.38&ap=0&ad_pos=7&skip=0&mute=0&placement=1&content_id=96Station_9993019&content_livestream=1&coppa=0&us_privacy=1YNN"
+    "stream": "https://dp86zvvitxks3.cloudfront.net/10901/88885512/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=88885512&ads.xumo_streamId=88885512&ads.channelId=88885512&ads.supply_id=10233&withResolution=true&ads.csid=viziowatchfree_us_filmrisefreemovies_ssai&ads.caid=FilmRiseFreeMovies&ads._fw_coppa=0&ads._fw_content_category=IAB1-5&ads._fw_content_genre=Entertainment%2CDrama%2CGD&ads._fw_content_language=en&ads._fw_content_rating=tv-14&ads._fw_h_x_country=US&ads.xumo_contentId=260&ads.xumo_contentName=FilmRiseFreeMovies&ads.xumo_providerId=260&ads.xumo_providerName=FilmRise&ads.xumo_channelName=FilmRiseFreeMovies&ads._fw_content_programmer_brand=FilmRiseFreeMovies&ads.xumo_adsystem=mediatailor&ads.tpcl=MIDROLL&ads.channelName=FilmRiseFreeMovies&ads.xumo_imdb_genre=&ads.amznslotId=&ads.xumo_platform=viziowatchfree&ads._fw_player_width=1400&ads._fw_player_height=900&ads._fw_is_lat=0&ads._fw_us_privacy=1YNN&ads._fw_app_bundle=vizio.watchfreeplus&ads._fw_deviceMake=Linux&ads._fw_device_model=Linux&ads.domain=watchfreeplus.com&ads.appName=watchfreeplus&ads.xumo_ifa=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&ads.xumo_ifaType=ppid&ads.vizdartoken=eyJhdWQiOiI5NiIsIndmcGNpZCI6MjkyMDk1NjY0MX0&ifa=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&ifa_type=ppid&lmt=0&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_make=Linux&device_model=Linux&language=en-US&w=1400&h=900&app_bundle=vizio.watchfreeplus&app_name=watchfreeplus&url=watchfreeplus.com&ip=20.169.103.126&ap=0&ad_pos=7&skip=0&mute=0&placement=1&content_id=96Station_9993019&content_livestream=1&coppa=0&us_privacy=1YNN&vizio_network_name=web"
   },
   "4116950975": {
     "id": "4116950975",
     "slug": "dark-matter-tv",
     "name": "Dark Matter TV",
-    "logo": "https://images.vizio.com/api/imageid/1652535898/320/180?quality=80",
+    "logo": "https://images.vizio.com/api/imageid/1652535898/320/180?quality=80&scale=1.0",
     "url": "https://www.watchfreeplus.com/live-tv-channels/4116950975/dark-matter-tv",
     "description": "Dark Matter TV collects the best film & TV from the dark side for fans of Sci-Fi, Action, Horror, and Crime. Discover new and old content from film buffs you can trust.",
-    "stream": "https://wurltricoast.global.transmit.live/hls/67f032bce3ed1615e41629bf/playlist.m3u8?wurl_channel=1570&wurl_name=DarkMatterTV&coppa=0&rdid=905a1fcb-9981-4df8-8418-0231a845149f&dnt=0&pr=1YNN&ifatype=ppid&lmt=0&bundleid=www.watchfreeplus.com&appname=WatchFree%2B%20Web&domain=www.watchfreeplus.com&w=1400&h=900&make=chrome&ads.vizdartoken=eyJhdWQiOiI5OCIsIndmcGNpZCI6NDExNjk1MDk2OH0&ifa=905a1fcb-9981-4df8-8418-0231a845149f&ifa_type=ppid&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_make=chrome&device_model=Linux&language=en-US&app_bundle=www.watchfreeplus.com&app_name=WatchFree%2B%20Web&ip=13.71.234.38&ap=0&ad_pos=7&skip=0&mute=0&placement=1&content_id=98wurl_tricoast_tv_dark_matter_01&content_livestream=1&us_privacy=1YNN"
+    "stream": "https://wurltricoast.global.transmit.live/hls/67f032bce3ed1615e41629bf/playlist.m3u8?wurl_channel=1570&wurl_name=DarkMatterTV&coppa=0&rdid=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&dnt=0&pr=1YNN&ifatype=ppid&lmt=0&bundleid=vizio.watchfreeplus&appname=watchfreeplus&domain=watchfreeplus.com&w=1400&h=900&make=Linux&ads.vizdartoken=eyJhdWQiOiI5OCIsIndmcGNpZCI6NDExNjk1MDk2OH0&ifa=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&ifa_type=ppid&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_make=Linux&device_model=Linux&language=en-US&app_bundle=vizio.watchfreeplus&app_name=watchfreeplus&url=watchfreeplus.com&ip=20.169.103.126&ap=0&ad_pos=7&skip=0&mute=0&placement=1&content_id=98wurl_tricoast_tv_dark_matter_01&content_livestream=1&us_privacy=1YNN&vizio_network_name=web"
   },
   "4238083592": {
     "id": "4238083592",
     "slug": "tribeca-channel",
     "name": "Tribeca Channel",
-    "logo": "https://images.vizio.com/api/imageid/1729091774/320/180?quality=80",
+    "logo": "https://images.vizio.com/api/imageid/1729091774/320/180?quality=80&scale=1.0",
     "url": "https://www.watchfreeplus.com/live-tv-channels/4238083592/tribeca-channel",
     "description": "Storytelling through a whole new lens. Featuring movie highlights from the Tribeca Film Festival as well as from Tribeca's year-round programming.",
-    "stream": "https://amg02042-amg02042c43-vizio-us-11531.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg02042-ottstudiofast-tribecasubfeed-vizious/playlist.m3u8?app_name=WatchFree%2B%20Web&app_bundle=www.watchfreeplus.com&url=www.watchfreeplus.com&ifa_type=ppid&lmt=0&dnt=0&did=905a1fcb-9981-4df8-8418-0231a845149f&us_privacy=1YNN&coppa=0&skip=0&device_make=chrome&w=1400&h=900&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6NDgyMzY4OTM0NH0&ifa=905a1fcb-9981-4df8-8418-0231a845149f&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_model=Linux&language=en-US&ip=13.71.234.38&ap=0&ad_pos=7&mute=0&placement=1&content_id=93tribe&content_livestream=1"
+    "stream": "https://amg02042-amg02042c43-vizio-us-11531.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg02042-ottstudiofast-tribecasubfeed-vizious/playlist.m3u8?app_name=watchfreeplus&app_bundle=vizio.watchfreeplus&url=watchfreeplus.com&ifa_type=ppid&lmt=0&dnt=0&did=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&us_privacy=1YNN&coppa=0&skip=0&device_make=Linux&w=1400&h=900&vizio_network_name=web&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6NDgyMzY4OTM0NH0&ifa=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_model=Linux&language=en-US&ip=20.169.103.126&ap=0&ad_pos=7&mute=0&placement=1&content_id=93tribe&content_livestream=1"
   },
   "4508874267": {
     "id": "4508874267",
     "slug": "shout-movies",
     "name": "Shout! Movies",
-    "logo": "https://images.vizio.com/api/imageid/1726939429/320/180?quality=80",
+    "logo": "https://images.vizio.com/api/imageid/1726939429/320/180?quality=80&scale=1.0",
     "url": "https://www.watchfreeplus.com/live-tv-channels/4508874267/shout-movies",
     "description": "The ultimate movie collection presented by Shout! TV.",
-    "stream": "https://amg00163-amg00163c15-vizio-us-7500.playouts.now.amagi.tv/playlist/amg00163-shoutfactory1-shoutmovies-vizious/playlist.m3u8?app_name=WatchFree%2B%20Web&app_bundle=www.watchfreeplus.com&url=www.watchfreeplus.com&ifa_type=ppid&lmt=0&dnt=0&did=905a1fcb-9981-4df8-8418-0231a845149f&us_privacy=1YNN&coppa=0&skip=0&device_make=chrome&w=1400&h=900&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6NDQ5NjY4MzA1OX0&ifa=905a1fcb-9981-4df8-8418-0231a845149f&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_model=Linux&language=en-US&ip=13.71.234.38&ap=0&ad_pos=7&mute=0&placement=1&content_id=93STMVS&content_livestream=1"
+    "stream": "https://amg00163-amg00163c15-vizio-us-7500.playouts.now.amagi.tv/playlist/amg00163-shoutfactory1-shoutmovies-vizious/playlist.m3u8?app_name=watchfreeplus&app_bundle=vizio.watchfreeplus&url=watchfreeplus.com&ifa_type=ppid&lmt=0&dnt=0&did=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&us_privacy=1YNN&coppa=0&skip=0&device_make=Linux&w=1400&h=900&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6NDQ5NjY4MzA1OX0&ifa=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_model=Linux&language=en-US&ip=20.169.103.126&ap=0&ad_pos=7&mute=0&placement=1&content_id=93STMVS&content_livestream=1&vizio_network_name=web"
   },
   "5080611340": {
     "id": "5080611340",
     "slug": "at-the-movies",
     "name": "At the Movies",
-    "logo": "https://images.vizio.com/api/imageid/1736245794/320/180?quality=80",
+    "logo": "https://images.vizio.com/api/imageid/1736245794/320/180?quality=80&scale=1.0",
     "url": "https://www.watchfreeplus.com/live-tv-channels/5080611340/at-the-movies",
     "description": "Grab your popcorn and settle in for the perfect mix of classic films from the \u201970s, \u201980s and \u201990s.",
-    "stream": "https://amg00136-amg00136c3-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg00136-amg00136c3-amgplt0022/playlist.m3u8?app_bundle=www.watchfreeplus.com&app_name=WatchFree%2B%20Web&channel_name=AttheMovies&content_livestream=1&coppa=0&device_make=chrome&did=905a1fcb-9981-4df8-8418-0231a845149f&dnt=0&h=900&ifa_type=ppid&lmt=0&network_name=WarnerbrothersDiscovery&skip=0&url=www.watchfreeplus.com&us_privacy=1YNN&w=1400&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6NTA3MTc2MjEwNn0&ifa=905a1fcb-9981-4df8-8418-0231a845149f&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_model=Linux&language=en-US&ip=13.71.234.38&ap=0&ad_pos=7&mute=0&placement=1&content_id=93amg00136c3"
+    "stream": "https://amg00136-amg00136c3-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg00136-amg00136c3-amgplt0022/playlist.m3u8?app_bundle=vizio.watchfreeplus&app_name=watchfreeplus&channel_name=AttheMovies&content_livestream=1&coppa=0&device_make=Linux&did=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&dnt=0&h=900&ifa_type=ppid&lmt=0&network_name=WarnerbrothersDiscovery&skip=0&url=watchfreeplus.com&us_privacy=1YNN&vizio_network_name=web&w=1400&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6NTA3MTc2MjEwNn0&ifa=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_model=Linux&language=en-US&ip=20.169.103.126&ap=0&ad_pos=7&mute=0&placement=1&content_id=93amg00136c3"
   },
   "4527693901": {
     "id": "4527693901",
     "slug": "50-cent-action",
     "name": "50 Cent Action",
-    "logo": "https://images.vizio.com/api/imageid/1727948426/320/180?quality=80",
+    "logo": "https://images.vizio.com/api/imageid/1727948426/320/180?quality=80&scale=1.0",
     "url": "https://www.watchfreeplus.com/live-tv-channels/4527693901/50-cent-action",
     "description": "50 Cent Action brings you high-octane movies and series, curated by 50 Cent himself, for the ultimate thrill ride.",
-    "stream": "https://amg00353-amg00353c49-vizio-us-7989.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-50centaction-vizious/playlist.m3u8?app_name=WatchFree%2B%20Web&app_bundle=www.watchfreeplus.com&url=www.watchfreeplus.com&ifa_type=ppid&lmt=0&dnt=0&did=905a1fcb-9981-4df8-8418-0231a845149f&us_privacy=1YNN&coppa=0&skip=0&device_make=chrome&w=1400&h=900&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6NDUyNTE1ODU0Nn0&ifa=905a1fcb-9981-4df8-8418-0231a845149f&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_model=Linux&language=en-US&ip=13.71.234.38&ap=0&ad_pos=7&mute=0&placement=1&content_id=93ACTION&content_livestream=1"
+    "stream": "https://amg00353-amg00353c49-vizio-us-7989.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-50centaction-vizious/playlist.m3u8?app_name=watchfreeplus&app_bundle=vizio.watchfreeplus&url=watchfreeplus.com&ifa_type=ppid&lmt=0&dnt=0&did=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&us_privacy=1YNN&coppa=0&skip=0&device_make=Linux&w=1400&h=900&vizio_network_name=web&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6NDUyNTE1ODU0Nn0&ifa=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_model=Linux&language=en-US&ip=20.169.103.126&ap=0&ad_pos=7&mute=0&placement=1&content_id=93ACTION&content_livestream=1"
   },
   "3103581912": {
     "id": "3103581912",
     "slug": "filmrise-action",
     "name": "FilmRise Action",
-    "logo": "https://images.vizio.com/api/imageid/1736242681/320/180?quality=80",
+    "logo": "https://images.vizio.com/api/imageid/1736242681/320/180?quality=80&scale=1.0",
     "url": "https://www.watchfreeplus.com/live-tv-channels/3103581912/filmrise-action",
     "description": "Catch action-packed movies all week long starring legends like Sylvester Stallone, Jason Statham, Nicholas Cage, Jean-Claude Van Damme, Samuel Jackson, and more!",
-    "stream": "https://dp86zvvitxks3.cloudfront.net/10901/88885508/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=88885508&ads.xumo_streamId=88885508&ads.channelId=88885508&ads.supply_id=10228&withResolution=true&ads.csid=viziowatchfree_us_filmriseaction_ssai&ads.caid=FilmRiseAction&ads._fw_coppa=0&ads._fw_content_category=IAB1-5&ads._fw_content_genre=Entertainment%2CAction%2CDrama%2CGD&ads._fw_content_language=en&ads._fw_content_rating=tv-14&ads._fw_h_x_country=US&ads.xumo_contentId=260&ads.xumo_contentName=FilmRiseAction&ads.xumo_providerId=260&ads.xumo_providerName=FilmRise&ads.xumo_channelName=FilmRiseAction&ads._fw_content_programmer_brand=FilmRiseAction&ads.xumo_adsystem=mediatailor&ads.tpcl=MIDROLL&ads.channelName=FilmRiseAction&ads.xumo_imdb_genre=&ads.amznslotId=&ads.xumo_platform=viziowatchfree&ads._fw_player_width=1400&ads._fw_player_height=900&ads._fw_is_lat=0&ads._fw_us_privacy=1YNN&ads._fw_app_bundle=www.watchfreeplus.com&ads._fw_deviceMake=chrome&ads._fw_device_model=Linux&ads.domain=www.watchfreeplus.com&ads.appName=WatchFree%2B%20Web&ads.xumo_ifa=37f37bf8-2ecb-4a71-84d7-17e7ed9f0072&ads.xumo_ifaType=ppid&ads.vizdartoken=eyJhdWQiOiI5NiIsIndmcGNpZCI6MjkyMDk1NjY1NX0&ifa=37f37bf8-2ecb-4a71-84d7-17e7ed9f0072&ifa_type=ppid&lmt=0&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_make=chrome&device_model=Linux&language=en-US&w=1400&h=900&app_bundle=www.watchfreeplus.com&app_name=WatchFree%2B%20Web&ip=172.183.157.186&ap=0&ad_pos=7&skip=0&mute=0&placement=1&content_id=96Station_9993033&content_genre=action&content_livestream=1&coppa=0&us_privacy=1YNN"
+    "stream": "https://dp86zvvitxks3.cloudfront.net/10901/88885508/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=88885508&ads.xumo_streamId=88885508&ads.channelId=88885508&ads.supply_id=10228&withResolution=true&ads.csid=viziowatchfree_us_filmriseaction_ssai&ads.caid=FilmRiseAction&ads._fw_coppa=0&ads._fw_content_category=IAB1-5&ads._fw_content_genre=Entertainment%2CAction%2CDrama%2CGD&ads._fw_content_language=en&ads._fw_content_rating=tv-14&ads._fw_h_x_country=US&ads.xumo_contentId=260&ads.xumo_contentName=FilmRiseAction&ads.xumo_providerId=260&ads.xumo_providerName=FilmRise&ads.xumo_channelName=FilmRiseAction&ads._fw_content_programmer_brand=FilmRiseAction&ads.xumo_adsystem=mediatailor&ads.tpcl=MIDROLL&ads.channelName=FilmRiseAction&ads.xumo_imdb_genre=&ads.amznslotId=&ads.xumo_platform=viziowatchfree&ads._fw_player_width=1400&ads._fw_player_height=900&ads._fw_is_lat=0&ads._fw_us_privacy=1YNN&ads._fw_app_bundle=vizio.watchfreeplus&ads._fw_deviceMake=Linux&ads._fw_device_model=Linux&ads.domain=watchfreeplus.com&ads.appName=watchfreeplus&ads.xumo_ifa=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&ads.xumo_ifaType=ppid&ads.vizdartoken=eyJhdWQiOiI5NiIsIndmcGNpZCI6MjkyMDk1NjY1NX0&ifa=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&ifa_type=ppid&lmt=0&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_make=Linux&device_model=Linux&language=en-US&w=1400&h=900&app_bundle=vizio.watchfreeplus&app_name=watchfreeplus&url=watchfreeplus.com&ip=20.169.103.126&ap=0&ad_pos=7&skip=0&mute=0&placement=1&content_id=96Station_9993033&content_genre=action&content_livestream=1&coppa=0&us_privacy=1YNN&vizio_network_name=web"
   },
   "3123029574": {
     "id": "3123029574",
     "slug": "amc-thrillers",
     "name": "AMC Thrillers",
-    "logo": "https://images.vizio.com/api/imageid/1646279455/320/180?quality=80",
+    "logo": "https://images.vizio.com/api/imageid/1646279455/320/180?quality=80&scale=1.0",
     "url": "https://www.watchfreeplus.com/live-tv-channels/3123029574/amc-thrillers",
     "description": "Get your adrenaline pumping with RUSH BY AMC \u2013 a collection of heart-pounding action/thrillers that will have you on the edge of your seat.",
-    "stream": "https://18f2fbf906cb473e8adbe37026e7e27f.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Vizio_RushByAMC/playlist.m3u8?ads.wurl_channel=476&ads.wurl_name=RushByAMC&ads.coppa=0&ads.psid=905a1fcb-9981-4df8-8418-0231a845149f&ads.targetopt=0&ads.us_privacy=1YNN&ads.ifa_type=ppid&ads.lmt=0&ads.app_bundle=www.watchfreeplus.com&ads.app_name=WatchFree%2B%20Web&ads.url=www.watchfreeplus.com&ads.w=1400&ads.h=900&ads.device_make=chrome&ads.vizdartoken=eyJhdWQiOiI5OCIsIndmcGNpZCI6MzA3NDI3NTc0OH0&ifa=905a1fcb-9981-4df8-8418-0231a845149f&ifa_type=ppid&lmt=0&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_make=chrome&device_model=Linux&language=en-US&w=1400&h=900&app_bundle=www.watchfreeplus.com&app_name=WatchFree%2B%20Web&ip=13.71.234.38&ap=0&ad_pos=7&skip=0&mute=0&placement=1&content_id=98wurl_amc_rushbyamc_1&content_livestream=1&coppa=0&us_privacy=1YNN"
+    "stream": "https://18f2fbf906cb473e8adbe37026e7e27f.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Vizio_RushByAMC/playlist.m3u8?ads.wurl_channel=476&ads.wurl_name=RushByAMC&ads.coppa=0&ads.psid=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&ads.targetopt=0&ads.us_privacy=1YNN&ads.ifa_type=ppid&ads.lmt=0&ads.app_bundle=vizio.watchfreeplus&ads.app_name=watchfreeplus&ads.url=watchfreeplus.com&ads.w=1400&ads.h=900&ads.device_make=Linux&ads.vizdartoken=eyJhdWQiOiI5OCIsIndmcGNpZCI6MzA3NDI3NTc0OH0&ifa=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&ifa_type=ppid&lmt=0&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_make=Linux&device_model=Linux&language=en-US&w=1400&h=900&app_bundle=vizio.watchfreeplus&app_name=watchfreeplus&url=watchfreeplus.com&ip=20.169.103.126&ap=0&ad_pos=7&skip=0&mute=0&placement=1&content_id=98wurl_amc_rushbyamc_1&content_livestream=1&coppa=0&us_privacy=1YNN&vizio_network_name=web"
   },
   "4586298622": {
     "id": "4586298622",
     "slug": "lifetime-movies-love-drama",
     "name": "Lifetime Movies: Love & Drama",
-    "logo": "https://images.vizio.com/api/imageid/1736207556/320/180?quality=80",
+    "logo": "https://images.vizio.com/api/imageid/1736207556/320/180?quality=80&scale=1.0",
     "url": "https://www.watchfreeplus.com/live-tv-channels/4586298622/lifetime-movies-love-drama",
     "description": "Welcome to your ultimate escape for juicy movies that stir up all the feels, Lifetime Movies Love & Drama.",
-    "stream": "https://amg00276-amg00276c28-vizio-us-8688.playouts.now.amagi.tv/playlist/amg00276-aetelevisionnetworksfast-lifetimemovieslovedrama-vizious/playlist.m3u8?app_name=WatchFree%2B%20Web&app_bundle=www.watchfreeplus.com&url=www.watchfreeplus.com&ifa_type=ppid&lmt=0&dnt=0&did=905a1fcb-9981-4df8-8418-0231a845149f&us_privacy=1YNN&coppa=0&skip=0&device_make=chrome&w=1400&h=900&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6NDU3ODQxNzkwOX0&ifa=905a1fcb-9981-4df8-8418-0231a845149f&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_model=Linux&language=en-US&ip=13.71.234.38&ap=0&ad_pos=7&mute=0&placement=1&content_id=93lfmld&content_livestream=1"
+    "stream": "https://amg00276-amg00276c28-vizio-us-8688.playouts.now.amagi.tv/playlist/amg00276-aetelevisionnetworksfast-lifetimemovieslovedrama-vizious/playlist.m3u8?app_name=watchfreeplus&app_bundle=vizio.watchfreeplus&url=watchfreeplus.com&ifa_type=ppid&lmt=0&dnt=0&did=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&us_privacy=1YNN&coppa=0&skip=0&device_make=Linux&w=1400&h=900&vizio_network_name=web&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6NDU3ODQxNzkwOX0&ifa=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_model=Linux&language=en-US&ip=20.169.103.126&ap=0&ad_pos=7&mute=0&placement=1&content_id=93lfmld&content_livestream=1"
   },
   "4443035314": {
     "id": "4443035314",
     "slug": "dove-channel",
     "name": "Dove Channel",
-    "logo": "https://images.vizio.com/api/imageid/1709130428/320/180?quality=80",
+    "logo": "https://images.vizio.com/api/imageid/1709130428/320/180?quality=80&scale=1.0",
     "url": "https://www.watchfreeplus.com/live-tv-channels/4443035314/dove-channel",
     "description": "Escape to romance and excitement with Dove, where heartwarming stories, light-hearted romances, inspiring dramas, and holiday escapes await. Your home away from home. Live. Laugh. Dove.",
-    "stream": "https://linear-896.frequency.stream/dist/vizio/896/hls/master/playlist.m3u8?ads.did=905a1fcb-9981-4df8-8418-0231a845149f&ads.us_privacy=1YNN&ads.lmt=0&ads.ifa_type=ppid&vizdartoken=eyJhdWQiOiIxNDkiLCJ3ZnBjaWQiOjQ0MjgzNDYxNzB9&ifa=905a1fcb-9981-4df8-8418-0231a845149f&ifa_type=ppid&lmt=0&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_make=chrome&device_model=Linux&language=en-US&w=1400&h=900&app_bundle=www.watchfreeplus.com&app_name=WatchFree%2B%20Web&ip=13.71.234.38&ap=0&ad_pos=7&skip=0&mute=0&placement=1&content_id=149station_896&content_livestream=1&coppa=0&us_privacy=1YNN"
+    "stream": "https://linear-896.frequency.stream/dist/vizio/896/hls/master/playlist.m3u8?ads.did=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&ads.us_privacy=1YNN&ads.lmt=0&ads.ifa_type=ppid&vizdartoken=eyJhdWQiOiIxNDkiLCJ3ZnBjaWQiOjQ0MjgzNDYxNzB9&ifa=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&ifa_type=ppid&lmt=0&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_make=Linux&device_model=Linux&language=en-US&w=1400&h=900&app_bundle=vizio.watchfreeplus&app_name=watchfreeplus&url=watchfreeplus.com&ip=20.169.103.126&ap=0&ad_pos=7&skip=0&mute=0&placement=1&content_id=149station_896&content_livestream=1&coppa=0&us_privacy=1YNN&vizio_network_name=web"
   },
   "3993644690": {
     "id": "3993644690",
     "slug": "spark-tv-light-love",
     "name": "Spark TV Light & Love",
-    "logo": "https://images.vizio.com/api/imageid/1729710649/320/180?quality=80",
+    "logo": "https://images.vizio.com/api/imageid/1729710649/320/180?quality=80&scale=1.0",
     "url": "https://www.watchfreeplus.com/live-tv-channels/3993644690/spark-tv-light-love",
     "description": "Romantic and family-friendly movies and series that will uplift, inspire and warm the heart.",
-    "stream": "https://wurlcandlelight.global.transmit.live/hls/68714af3296cf9171b9d7de5/playlist.m3u8?wurl_channel=939&wurl_name=SparkTV&coppa=0&rdid=905a1fcb-9981-4df8-8418-0231a845149f&dnt=0&pr=1YNN&ifatype=ppid&lmt=0&bundleid=www.watchfreeplus.com&appname=WatchFree%2B%20Web&domain=www.watchfreeplus.com&w=1400&h=900&make=chrome&ads.vizdartoken=eyJhdWQiOiI5OCIsIndmcGNpZCI6Mzk5MzY0NDY4N30&ifa=905a1fcb-9981-4df8-8418-0231a845149f&ifa_type=ppid&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_make=chrome&device_model=Linux&language=en-US&app_bundle=www.watchfreeplus.com&app_name=WatchFree%2B%20Web&ip=13.71.234.38&ap=0&ad_pos=7&skip=0&mute=0&placement=1&content_id=98wurl_candlelightmedia_sparklightlove_1&content_livestream=1&us_privacy=1YNN"
+    "stream": "https://wurlcandlelight.global.transmit.live/hls/68714af3296cf9171b9d7de5/playlist.m3u8?wurl_channel=939&wurl_name=SparkTV&coppa=0&rdid=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&dnt=0&pr=1YNN&ifatype=ppid&lmt=0&bundleid=vizio.watchfreeplus&appname=watchfreeplus&domain=watchfreeplus.com&w=1400&h=900&make=Linux&vizio_network_name=web&ads.vizdartoken=eyJhdWQiOiI5OCIsIndmcGNpZCI6Mzk5MzY0NDY4N30&ifa=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&ifa_type=ppid&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_make=Linux&device_model=Linux&language=en-US&app_bundle=vizio.watchfreeplus&app_name=watchfreeplus&url=watchfreeplus.com&ip=20.169.103.126&ap=0&ad_pos=7&skip=0&mute=0&placement=1&content_id=98wurl_candlelightmedia_sparklightlove_1&content_livestream=1&us_privacy=1YNN"
   },
   "3765121000": {
     "id": "3765121000",
     "slug": "ion",
     "name": "ION",
-    "logo": "https://images.vizio.com/api/imageid/1699788993/320/180?quality=80",
+    "logo": "https://images.vizio.com/api/imageid/1699788993/320/180?quality=80&scale=1.0",
     "url": "https://www.watchfreeplus.com/live-tv-channels/3765121000/ion",
     "description": "ION's\u00a0Positively Entertaining lineup features major cable & broadcast shows, original series and special events!",
-    "stream": "https://wurlewscripps.global.transmit.live/hls/68b9b0338cacd6fc468c222c/v1/scripps_ion_1/vizio_us/latest/main/hls/playlist.m3u8?wurl_channel=1116&wurl_name=ION&coppa=0&rdid=905a1fcb-9981-4df8-8418-0231a845149f&dnt=0&pr=1YNN&ifatype=ppid&lmt=0&bundleid=www.watchfreeplus.com&appname=WatchFree%2B%20Web&domain=www.watchfreeplus.com&w=1400&h=900&make=chrome&ads.vizdartoken=eyJhdWQiOiI5OCIsIndmcGNpZCI6Mzc2NTEwMzgwNn0&ifa=905a1fcb-9981-4df8-8418-0231a845149f&ifa_type=ppid&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_make=chrome&device_model=Linux&language=en-US&app_bundle=www.watchfreeplus.com&app_name=WatchFree%2B%20Web&ip=13.71.234.38&ap=0&ad_pos=7&skip=0&mute=0&placement=1&content_id=98wurl_scripps_ion_1&content_livestream=1&us_privacy=1YNN"
+    "stream": "https://wurlewscripps.global.transmit.live/hls/68b9b0338cacd6fc468c222c/v1/scripps_ion_1/vizio_us/latest/main/hls/playlist.m3u8?wurl_channel=1116&wurl_name=ION&coppa=0&rdid=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&dnt=0&pr=1YNN&ifatype=ppid&lmt=0&bundleid=vizio.watchfreeplus&appname=watchfreeplus&domain=watchfreeplus.com&w=1400&h=900&make=Linux&vizio_network_name=web&ads.vizdartoken=eyJhdWQiOiI5OCIsIndmcGNpZCI6Mzc2NTEwMzgwNn0&ifa=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&ifa_type=ppid&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_make=Linux&device_model=Linux&language=en-US&app_bundle=vizio.watchfreeplus&app_name=watchfreeplus&url=watchfreeplus.com&ip=20.169.103.126&ap=0&ad_pos=7&skip=0&mute=0&placement=1&content_id=98wurl_scripps_ion_1&content_livestream=1&us_privacy=1YNN"
   },
   "3788368307": {
     "id": "3788368307",
     "slug": "ion-mystery",
     "name": "ION Mystery",
-    "logo": "https://images.vizio.com/api/imageid/1646486384/320/180?quality=80",
+    "logo": "https://images.vizio.com/api/imageid/1646486384/320/180?quality=80&scale=1.0",
     "url": "https://www.watchfreeplus.com/live-tv-channels/3788368307/ion-mystery",
     "description": "ION Mystery invites you to join the investigation every day of the week, with edge-of-your-seat thrillers that will keep you guessing until the very end.",
-    "stream": "https://bdd9b4ef.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fSU9OTXlzdGVyeV9ITFM/playlist.m3u8?ads.wurl_channel=1206&ads.wurl_name=IONMystery&ads.coppa=0&ads.psid=905a1fcb-9981-4df8-8418-0231a845149f&ads.targetopt=0&ads.us_privacy=1YNN&ads.ifa_type=ppid&ads.lmt=0&ads.app_bundle=www.watchfreeplus.com&ads.app_name=WatchFree%2B%20Web&ads.url=www.watchfreeplus.com&ads.w=1400&ads.h=900&ads.device_make=chrome&ads.vizdartoken=eyJhdWQiOiI5OCIsIndmcGNpZCI6Mzc4ODM2ODI3MX0&ifa=905a1fcb-9981-4df8-8418-0231a845149f&ifa_type=ppid&lmt=0&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_make=chrome&device_model=Linux&language=en-US&w=1400&h=900&app_bundle=www.watchfreeplus.com&app_name=WatchFree%2B%20Web&ip=13.71.234.38&ap=0&ad_pos=7&skip=0&mute=0&placement=1&content_id=98wurl_scripps_ionmystery_1&content_livestream=1&coppa=0&us_privacy=1YNN"
+    "stream": "https://bdd9b4ef.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fSU9OTXlzdGVyeV9ITFM/playlist.m3u8?ads.wurl_channel=1206&ads.wurl_name=IONMystery&ads.coppa=0&ads.psid=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&ads.targetopt=0&ads.us_privacy=1YNN&ads.ifa_type=ppid&ads.lmt=0&ads.app_bundle=vizio.watchfreeplus&ads.app_name=watchfreeplus&ads.url=watchfreeplus.com&ads.w=1400&ads.h=900&ads.device_make=Linux&ads.vizio_network_name=web&ads.vizdartoken=eyJhdWQiOiI5OCIsIndmcGNpZCI6Mzc4ODM2ODI3MX0&ifa=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&ifa_type=ppid&lmt=0&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_make=Linux&device_model=Linux&language=en-US&w=1400&h=900&app_bundle=vizio.watchfreeplus&app_name=watchfreeplus&url=watchfreeplus.com&ip=20.169.103.126&ap=0&ad_pos=7&skip=0&mute=0&placement=1&content_id=98wurl_scripps_ionmystery_1&content_livestream=1&coppa=0&us_privacy=1YNN&vizio_network_name=web"
   },
   "3103581942": {
     "id": "3103581942",
     "slug": "ion-plus",
     "name": "ION Plus",
-    "logo": "https://images.vizio.com/api/imageid/1736245154/320/180?quality=80",
+    "logo": "https://images.vizio.com/api/imageid/1736245154/320/180?quality=80&scale=1.0",
     "url": "https://www.watchfreeplus.com/live-tv-channels/3103581942/ion-plus",
     "description": "Get more with ION Plus. More suspense, more action, more to love - every day of the week.",
-    "stream": "https://6358c493.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fSW9uUGx1c19ITFM/playlist.m3u8?ads.wurl_channel=378&ads.wurl_name=IonPlus&ads.coppa=0&ads.psid=905a1fcb-9981-4df8-8418-0231a845149f&ads.targetopt=0&ads.us_privacy=1YNN&ads.ifa_type=ppid&ads.lmt=0&ads.app_bundle=www.watchfreeplus.com&ads.app_name=WatchFree%2B%20Web&ads.url=www.watchfreeplus.com&ads.w=1400&ads.h=900&ads.device_make=chrome&ads.vizdartoken=eyJhdWQiOiI5OCIsIndmcGNpZCI6Mjk2ODYwMjQ2Nn0&ifa=905a1fcb-9981-4df8-8418-0231a845149f&ifa_type=ppid&lmt=0&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_make=chrome&device_model=Linux&language=en-US&w=1400&h=900&app_bundle=www.watchfreeplus.com&app_name=WatchFree%2B%20Web&ip=13.71.234.38&ap=0&ad_pos=7&skip=0&mute=0&placement=1&content_id=98wurl_ion_ion_plus_1&content_livestream=1&coppa=0&us_privacy=1YNN"
+    "stream": "https://6358c493.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fSW9uUGx1c19ITFM/playlist.m3u8?ads.wurl_channel=378&ads.wurl_name=IonPlus&ads.coppa=0&ads.psid=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&ads.targetopt=0&ads.us_privacy=1YNN&ads.ifa_type=ppid&ads.lmt=0&ads.app_bundle=vizio.watchfreeplus&ads.app_name=watchfreeplus&ads.url=watchfreeplus.com&ads.w=1400&ads.h=900&ads.device_make=Linux&ads.vizio_network_name=web&ads.vizdartoken=eyJhdWQiOiI5OCIsIndmcGNpZCI6Mjk2ODYwMjQ2Nn0&ifa=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&ifa_type=ppid&lmt=0&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_make=Linux&device_model=Linux&language=en-US&w=1400&h=900&app_bundle=vizio.watchfreeplus&app_name=watchfreeplus&url=watchfreeplus.com&ip=20.169.103.126&ap=0&ad_pos=7&skip=0&mute=0&placement=1&content_id=98wurl_ion_ion_plus_1&content_livestream=1&coppa=0&us_privacy=1YNN&vizio_network_name=web"
   },
   "3103581940": {
     "id": "3103581940",
     "slug": "game-show-central",
     "name": "Game Show Central",
-    "logo": "https://images.vizio.com/api/imageid/1646485316/320/180?quality=80",
+    "logo": "https://images.vizio.com/api/imageid/1646485316/320/180?quality=80&scale=1.0",
     "url": "https://www.watchfreeplus.com/live-tv-channels/3103581940/game-show-central",
     "description": "A channel of fast, fun game show programming with something for everyone.  We offer round-the-clock beat-the-clock entertainment.",
-    "stream": "https://d56be438.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fR2FtZVNob3dDZW50cmFsX0hMUw/playlist.m3u8?ads.wurl_channel=416&ads.wurl_name=GameShowCentral&ads.coppa=0&ads.psid=905a1fcb-9981-4df8-8418-0231a845149f&ads.targetopt=0&ads.us_privacy=1YNN&ads.ifa_type=ppid&ads.lmt=0&ads.app_bundle=www.watchfreeplus.com&ads.app_name=WatchFree%2B%20Web&ads.url=www.watchfreeplus.com&ads.w=1400&ads.h=900&ads.device_make=chrome&ads.vizdartoken=eyJhdWQiOiI5OCIsIndmcGNpZCI6MjkyNzUyNTMyM30&ifa=905a1fcb-9981-4df8-8418-0231a845149f&ifa_type=ppid&lmt=0&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_make=chrome&device_model=Linux&language=en-US&w=1400&h=900&app_bundle=www.watchfreeplus.com&app_name=WatchFree%2B%20Web&ip=13.71.234.38&ap=0&ad_pos=7&skip=0&mute=0&placement=1&content_id=98wurl_gsn_gameshowchannnel_1&content_genre=reality&content_livestream=1&coppa=0&us_privacy=1YNN"
+    "stream": "https://d56be438.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fR2FtZVNob3dDZW50cmFsX0hMUw/playlist.m3u8?ads.wurl_channel=416&ads.wurl_name=GameShowCentral&ads.coppa=0&ads.psid=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&ads.targetopt=0&ads.us_privacy=1YNN&ads.ifa_type=ppid&ads.lmt=0&ads.app_bundle=vizio.watchfreeplus&ads.app_name=watchfreeplus&ads.url=watchfreeplus.com&ads.w=1400&ads.h=900&ads.device_make=Linux&ads.vizdartoken=eyJhdWQiOiI5OCIsIndmcGNpZCI6MjkyNzUyNTMyM30&ifa=4d06c3f1-c0f6-4493-80b5-2ff47f4b768e&ifa_type=ppid&lmt=0&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_make=Linux&device_model=Linux&language=en-US&w=1400&h=900&app_bundle=vizio.watchfreeplus&app_name=watchfreeplus&url=watchfreeplus.com&ip=20.169.103.126&ap=0&ad_pos=7&skip=0&mute=0&placement=1&content_id=98wurl_gsn_gameshowchannnel_1&content_genre=reality&content_livestream=1&coppa=0&us_privacy=1YNN&vizio_network_name=web"
   },
   "4661461691": {
     "id": "4661461691",
     "slug": "heartland",
     "name": "Heartland",
-    "logo": "https://images.vizio.com/api/imageid/1736164447/320/180?quality=80",
+    "logo": "https://images.vizio.com/api/imageid/1736164447/320/180?quality=80&scale=1.0",
     "url": "https://www.watchfreeplus.com/live-tv-channels/4661461691/heartland",
-    "description": "Visit the Heartland ranch and its close-knit multi-generational family in Canada\u2019s longest-running hourlong drama series.",
-    "stream": "https://amg00353-amg00353c68-vizio-us-9821.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-heartlandclassic-vizious/playlist.m3u8?app_name=WatchFree%2B%20Web&app_bundle=www.watchfreeplus.com&url=www.watchfreeplus.com&ifa_type=ppid&lmt=0&dnt=0&did=905a1fcb-9981-4df8-8418-0231a845149f&us_privacy=1YNN&coppa=0&skip=0&device_make=chrome&w=1400&h=900&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6NDY1OTk2NTkzNn0&ifa=905a1fcb-9981-4df8-8418-0231a845149f&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_model=Linux&language=en-US&ip=13.71.234.38&ap=0&ad_pos=7&mute=0&placement=1&content_id=93HRTCL&content_livestream=1"
+    "stream": "https://amg00353-amg00353c68-vizio-us-9821.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-heartlandclassic-vizious/playlist.m3u8?app_name=WatchFree%2B%20Web&app_bundle=www.watchfreeplus.com&url=www.watchfreeplus.com&ifa_type=ppid&lmt=0&dnt=0&did=905a1fcb-9981-4df8-8418-0231a845149f&us_privacy=1YNN&coppa=0&skip=0&device_make=chrome&w=1400&h=900&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6NDY1OTk2NTkzNn0&ifa=905a1fcb-9981-4df8-8418-0231a845149f&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_model=Linux&language=en-US&ip=13.71.234.38&ap=0&ad_pos=7&mute=0&placement=1&content_id=93HRTCL&content_livestream=1",
+    "description": "Visit the Heartland ranch and its close-knit multi-generational family in Canada\u2019s longest-running hourlong drama series."
   },
   "4642527063": {
     "id": "4642527063",
     "slug": "the-price-is-right-drew-carey",
     "name": "The Price is Right: Drew Carey",
-    "logo": "https://images.vizio.com/api/imageid/1736164437/320/180?quality=80",
+    "logo": "https://images.vizio.com/api/imageid/1736164437/320/180?quality=80&scale=1.0",
     "url": "https://www.watchfreeplus.com/live-tv-channels/4642527063/the-price-is-right-drew-carey",
-    "description": "They came, they bid, they won! The Price is Right with Drew Carey now has its own channel. Join us 24/7 for America\u2019s longest running game show.",
-    "stream": "https://amg00145-amg00145c21-vizio-us-9478.playouts.now.amagi.tv/playlist/amg00145-fremantlemediafast-tpirdrewcarey10min-vizious/playlist.m3u8?app_name=WatchFree%2B%20Web&app_bundle=www.watchfreeplus.com&url=www.watchfreeplus.com&ifa_type=ppid&lmt=0&dnt=0&did=905a1fcb-9981-4df8-8418-0231a845149f&us_privacy=1YNN&coppa=0&skip=0&device_make=chrome&w=1400&h=900&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6NDYzMjU4NTE1OH0&ifa=905a1fcb-9981-4df8-8418-0231a845149f&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_model=Linux&language=en-US&ip=13.71.234.38&ap=0&ad_pos=7&mute=0&placement=1&content_id=93TPRDS&content_livestream=1"
+    "stream": "https://amg00145-amg00145c21-vizio-us-9478.playouts.now.amagi.tv/playlist/amg00145-fremantlemediafast-tpirdrewcarey10min-vizious/playlist.m3u8?app_name=WatchFree%2B%20Web&app_bundle=www.watchfreeplus.com&url=www.watchfreeplus.com&ifa_type=ppid&lmt=0&dnt=0&did=905a1fcb-9981-4df8-8418-0231a845149f&us_privacy=1YNN&coppa=0&skip=0&device_make=chrome&w=1400&h=900&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6NDYzMjU4NTE1OH0&ifa=905a1fcb-9981-4df8-8418-0231a845149f&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_model=Linux&language=en-US&ip=13.71.234.38&ap=0&ad_pos=7&mute=0&placement=1&content_id=93TPRDS&content_livestream=1",
+    "description": "They came, they bid, they won! The Price is Right with Drew Carey now has its own channel. Join us 24/7 for America\u2019s longest running game show."
   },
   "4639490513": {
     "id": "4639490513",
     "slug": "family-feud",
     "name": "Family Feud",
-    "logo": "https://images.vizio.com/api/imageid/1736164538/320/180?quality=80",
+    "logo": "https://images.vizio.com/api/imageid/1736164538/320/180?quality=80&scale=1.0",
     "url": "https://www.watchfreeplus.com/live-tv-channels/4639490513/family-feud",
     "stream": "https://dp86zvvitxks3.cloudfront.net/10901/88885592/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=88885592&ads.xumo_streamId=88885592&ads.channelId=88885592&ads.supply_id=30010&withResolution=true&ads.csid=viziowatchfree_us_familyfeud_ssai&ads.caid=FamilyFeud&ads._fw_coppa=0&ads._fw_content_category=IAB1-7&ads._fw_content_genre=Entertainment%2CGameShow%2CGV%2CQG&ads._fw_content_language=en&ads._fw_content_rating=tv-pg&ads._fw_h_x_country=US&ads.xumo_contentId=170&ads.xumo_contentName=FamilyFeud&ads.xumo_providerId=170&ads.xumo_providerName=FamilyFeud&ads.xumo_channelName=FamilyFeud&ads._fw_content_programmer_brand=FamilyFeud&ads.xumo_adsystem=mediatailor&ads.tpcl=MIDROLL&ads.channelName=FamilyFeud&ads.xumo_imdb_genre=&ads.amznslotId=&ads.xumo_platform=viziowatchfree&ads._fw_player_width=1400&ads._fw_player_height=900&ads._fw_is_lat=0&ads._fw_us_privacy=1YNN&ads._fw_app_bundle=www.watchfreeplus.com&ads._fw_deviceMake=chrome&ads._fw_device_model=Linux&ads.domain=www.watchfreeplus.com&ads.appName=WatchFree%2B%20Web&ads.xumo_ifa=8e726441-e124-48a1-b103-0bb08b34fa23&ads.xumo_ifaType=ppid&ads.vizdartoken=eyJhdWQiOiI5NiIsIndmcGNpZCI6NDYzOTQ5MDUwOX0&ifa=8e726441-e124-48a1-b103-0bb08b34fa23&ifa_type=ppid&lmt=0&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_make=chrome&device_model=Linux&language=en-US&w=1400&h=900&app_bundle=www.watchfreeplus.com&app_name=WatchFree%2B%20Web&ip=20.168.128.86&ap=0&ad_pos=7&skip=0&mute=0&placement=1&content_id=96Station_88885592&content_livestream=1&coppa=0&us_privacy=1YNN",
     "description": "Hosted by Steve Harvey, two families battle it out by answering survey questions for a chance to win cash and prizes."
@@ -300,7 +300,7 @@
     "id": "4355109479",
     "slug": "the-conners",
     "name": "The Conners",
-    "logo": "https://images.vizio.com/api/imageid/1703917300/320/180?quality=80",
+    "logo": "https://images.vizio.com/api/imageid/1703917300/320/180?quality=80&scale=1.0",
     "url": "https://www.watchfreeplus.com/live-tv-channels/4355109479/the-conners",
     "stream": "https://amg00353-amg00353c36-vizio-us-4756.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-theconners-vizious/playlist.m3u8?app_name=WatchFree%2B%20Web&app_bundle=www.watchfreeplus.com&url=www.watchfreeplus.com&ifa_type=ppid&lmt=0&dnt=0&did=8e726441-e124-48a1-b103-0bb08b34fa23&us_privacy=1YNN&coppa=0&skip=0&device_make=chrome&w=1400&h=900&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6NDMyNzcwMDI2MH0&ifa=8e726441-e124-48a1-b103-0bb08b34fa23&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_model=Linux&language=en-US&ip=20.168.128.86&ap=0&ad_pos=7&mute=0&placement=1&content_id=93THCONS&content_livestream=1",
     "description": "The Conners grapple with parenthood, dating, financial pressures, aging and in-laws in working-class America."
@@ -309,7 +309,7 @@
     "id": "3823982953",
     "slug": "deal-zone",
     "name": "Deal Zone",
-    "logo": "https://images.vizio.com/api/imageid/1736243602/320/180?quality=80",
+    "logo": "https://images.vizio.com/api/imageid/1736243602/320/180?quality=80&scale=1.0",
     "url": "https://www.watchfreeplus.com/live-tv-channels/3823982953/deal-zone",
     "stream": "https://acae5ac4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRGVhbFpvbmVfSExT/playlist.m3u8?ads.wurl_channel=1099&ads.wurl_name=DealZone&ads.coppa=0&ads.psid=3d1ced5f-ead8-4f48-a3fd-8c789adcaacc&ads.targetopt=0&ads.us_privacy=1YNN&ads.ifa_type=ppid&ads.lmt=0&ads.app_bundle=www.watchfreeplus.com&ads.app_name=WatchFree%2B%20Web&ads.url=www.watchfreeplus.com&ads.w=1400&ads.h=900&ads.device_make=chrome&ads.vizdartoken=eyJhdWQiOiI5OCIsIndmcGNpZCI6MzgyMzk4MjY1MX0&ifa=3d1ced5f-ead8-4f48-a3fd-8c789adcaacc&ifa_type=ppid&lmt=0&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_make=chrome&device_model=Linux&language=en-US&w=1400&h=900&app_bundle=www.watchfreeplus.com&app_name=WatchFree%2B%20Web&ip=40.84.171.227&ap=0&ad_pos=7&skip=0&mute=0&placement=1&content_id=98wurl_aenetworks_dealzone_1&content_livestream=1&coppa=0&us_privacy=1YNN",
     "description": "Go big or go home. Follow the hunt for the best deals around, with unforgettable pawns, antiques, auctions, and road trips."
@@ -318,7 +318,7 @@
     "id": "3823982963",
     "slug": "midsomer-murders",
     "name": "Midsomer Murders",
-    "logo": "https://images.vizio.com/api/imageid/1719740769/320/180?quality=80",
+    "logo": "https://images.vizio.com/api/imageid/1719740769/320/180?quality=80&scale=1.0",
     "url": "https://www.watchfreeplus.com/live-tv-channels/3823982963/midsomer-murders",
     "stream": "https://784ec50e20a642d3978bf15fd1e3cde7.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Vizio_MidsomerMurders/playlist.m3u8?ads.wurl_channel=994&ads.wurl_name=MidsomerMurders&ads.coppa=0&ads.psid=4a4c82d5-3e1a-4617-bdc9-e19c52c2730f&ads.targetopt=0&ads.us_privacy=1YNN&ads.ifa_type=ppid&ads.lmt=0&ads.app_bundle=www.watchfreeplus.com&ads.app_name=WatchFree%2B%20Web&ads.url=www.watchfreeplus.com&ads.w=1400&ads.h=900&ads.device_make=chrome&ads.vizdartoken=eyJhdWQiOiI5OCIsIndmcGNpZCI6MzgyMzk4MjY1NX0&ifa=4a4c82d5-3e1a-4617-bdc9-e19c52c2730f&ifa_type=ppid&lmt=0&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_make=chrome&device_model=Linux&language=en-US&w=1400&h=900&app_bundle=www.watchfreeplus.com&app_name=WatchFree%2B%20Web&ip=52.155.39.79&ap=0&ad_pos=7&skip=0&mute=0&placement=1&content_id=98wurl_all3media_midsomer_1&content_livestream=1&coppa=0&us_privacy=1YNN",
     "description": "Popular British Crime series set in a beautiful English county with a huge death toll. Based on the \u2018Inspector Barnaby' novels by Caroline Graham."
@@ -327,7 +327,7 @@
     "id": "3307607636",
     "slug": "the-walking-dead-universe",
     "name": "The Walking Dead Universe",
-    "logo": "https://images.vizio.com/api/imageid/1646848053/320/180?quality=80",
+    "logo": "https://images.vizio.com/api/imageid/1646848053/320/180?quality=80&scale=1.0",
     "url": "https://www.watchfreeplus.com/live-tv-channels/3307607636/the-walking-dead-universe",
     "stream": "https://3544bb307ed14ee28dc1e02dfc7056be.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/Vizio_TWDUniverseExperience/playlist.m3u8?ads.wurl_channel=565&ads.wurl_name=TWDUniverseExperience&ads.coppa=0&ads.psid=af9e91fa-aafa-48e3-b1ce-0dc10545c6dd&ads.targetopt=0&ads.us_privacy=1YNN&ads.ifa_type=ppid&ads.lmt=0&ads.app_bundle=www.watchfreeplus.com&ads.app_name=WatchFree%2B%20Web&ads.url=www.watchfreeplus.com&ads.w=1400&ads.h=900&ads.device_make=chrome&ads.vizdartoken=eyJhdWQiOiI5OCIsIndmcGNpZCI6MzI4OTA3ODQ5MH0&ifa=af9e91fa-aafa-48e3-b1ce-0dc10545c6dd&ifa_type=ppid&lmt=0&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_make=chrome&device_model=Linux&language=en-US&w=1400&h=900&app_bundle=www.watchfreeplus.com&app_name=WatchFree%2B%20Web&ip=20.49.62.195&ap=0&ad_pos=7&skip=0&mute=0&placement=1&content_id=98wurl_amc_twdfanexperience_1&content_genre=drama&content_livestream=1&coppa=0&us_privacy=1YNN",
     "description": "Dive into episodes of The Walking Dead and Fear the Walking Dead and join your heroes as they fight to stay alive."
@@ -336,7 +336,7 @@
     "id": "4007148434",
     "slug": "deal-or-no-deal",
     "name": "Deal or No Deal",
-    "logo": "https://images.vizio.com/api/imageid/1643239009/320/180?quality=80",
+    "logo": "https://images.vizio.com/api/imageid/1643239009/320/180?quality=80&scale=1.0",
     "url": "https://www.watchfreeplus.com/live-tv-channels/4007148434/deal-or-no-deal",
     "stream": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00627-banijaygroup-dealornodeal-vizious/playlist.m3u8?did=3d1ced5f-ead8-4f48-a3fd-8c789adcaacc&us_privacy=1YNN&ifa_type=ppid&lmt=0&app_name=WatchFree%2B%20Web&app_bundle=www.watchfreeplus.com&url=www.watchfreeplus.com&dnt=0&coppa=0&device_make=chrome&w=1400&h=900&skip=0&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6NDAwNjE4MDI0Mn0&ifa=3d1ced5f-ead8-4f48-a3fd-8c789adcaacc&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_model=Linux&language=en-US&ip=40.84.171.227&ap=0&ad_pos=7&mute=0&placement=1&content_id=93DORNOD&content_livestream=1",
     "description": "Deal Or No Deal is the ground breaking hit game show where contestants play and deal for a top cash prize in a contest of nerves, luck and raw intuition."
@@ -345,7 +345,7 @@
     "id": "3621616627",
     "slug": "are-we-there-yet",
     "name": "Are We There Yet?",
-    "logo": "https://images.vizio.com/api/imageid/1646279473/320/180?quality=80",
+    "logo": "https://images.vizio.com/api/imageid/1646279473/320/180?quality=80&scale=1.0",
     "url": "https://www.watchfreeplus.com/live-tv-channels/3621616627/are-we-there-yet",
     "stream": "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00353-lionsgatestudio-arewethereyet-vizious/playlist.m3u8?did=af9e91fa-aafa-48e3-b1ce-0dc10545c6dd&us_privacy=1YNN&ifa_type=ppid&lmt=0&app_name=WatchFree%2B%20Web&app_bundle=www.watchfreeplus.com&url=www.watchfreeplus.com&dnt=0&coppa=0&device_make=chrome&w=1400&h=900&skip=0&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6MzYyMDExOTI2MH0&ifa=af9e91fa-aafa-48e3-b1ce-0dc10545c6dd&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_model=Linux&language=en-US&ip=20.49.62.195&ap=0&ad_pos=7&mute=0&placement=1&content_id=93RWTHYT&content_livestream=1",
     "description": "From acclaimed actor/producer Ice Cube and based on the hit film, \"Are We There Yet?\" focuses on the life challenges faced by a newly blended family."
@@ -354,7 +354,7 @@
     "id": "4583338663",
     "slug": "love-thy-neighbor",
     "name": "Love Thy Neighbor",
-    "logo": "https://images.vizio.com/api/imageid/1735727932/320/180?quality=80",
+    "logo": "https://images.vizio.com/api/imageid/1735727932/320/180?quality=80&scale=1.0",
     "url": "https://www.watchfreeplus.com/live-tv-channels/4583338663/love-thy-neighbor",
     "stream": "https://amg00353-amg00353c48-vizio-us-8534.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-lovethyneighbor-vizious/playlist.m3u8?app_name=WatchFree%2B%20Web&app_bundle=www.watchfreeplus.com&url=www.watchfreeplus.com&ifa_type=ppid&lmt=0&dnt=0&did=af9e91fa-aafa-48e3-b1ce-0dc10545c6dd&us_privacy=1YNN&coppa=0&skip=0&device_make=chrome&w=1400&h=900&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6NDU2OTUzMjYxNn0&ifa=af9e91fa-aafa-48e3-b1ce-0dc10545c6dd&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_model=Linux&language=en-US&ip=20.49.62.195&ap=0&ad_pos=7&mute=0&placement=1&content_id=93LVTHNB&content_livestream=1",
     "description": "Tyler Perry\u2019s feel-good sitcom set in a family-run diner, where outspoken Hattie Mae Love dishes out laughs, love, and life lessons."
@@ -363,7 +363,7 @@
     "id": "3284810512",
     "slug": "forensic-files",
     "name": "Forensic Files",
-    "logo": "https://images.vizio.com/api/imageid/1646483629/320/180?quality=80",
+    "logo": "https://images.vizio.com/api/imageid/1646483629/320/180?quality=80&scale=1.0",
     "url": "https://www.watchfreeplus.com/live-tv-channels/3284810512/forensic-files",
     "stream": "https://dp86zvvitxks3.cloudfront.net/10901/88885516/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=88885516&ads.xumo_streamId=88885516&ads.channelId=88885516&ads.supply_id=10238&withResolution=true&ads.csid=viziowatchfree_us_forensicfiles_ssai&ads.caid=ForensicFiles&ads._fw_coppa=0&ads._fw_content_category=IAB1-7&ads._fw_content_genre=Entertainment%2CCrime%2CSM%2CGV&ads._fw_content_language=en&ads._fw_content_rating=tv-pg&ads._fw_h_x_country=US&ads.xumo_contentId=1072&ads.xumo_contentName=ForensicFiles&ads.xumo_providerId=1072&ads.xumo_providerName=ForensicFiles&ads.xumo_channelName=ForensicFiles&ads._fw_content_programmer_brand=ForensicFiles&ads.xumo_adsystem=mediatailor&ads.tpcl=MIDROLL&ads.channelName=ForensicFiles&ads.xumo_imdb_genre=&ads.amznslotId=&ads.xumo_platform=viziowatchfree&ads._fw_player_width=1400&ads._fw_player_height=900&ads._fw_is_lat=0&ads._fw_us_privacy=1YNN&ads._fw_app_bundle=www.watchfreeplus.com&ads._fw_deviceMake=chrome&ads._fw_device_model=Linux&ads.domain=www.watchfreeplus.com&ads.appName=WatchFree%2B%20Web&ads.xumo_ifa=4a4c82d5-3e1a-4617-bdc9-e19c52c2730f&ads.xumo_ifaType=ppid&ads.vizdartoken=eyJhdWQiOiI5NiIsIndmcGNpZCI6MzI2MzQ4OTI4Mn0&ifa=4a4c82d5-3e1a-4617-bdc9-e19c52c2730f&ifa_type=ppid&lmt=0&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_make=chrome&device_model=Linux&language=en-US&w=1400&h=900&app_bundle=www.watchfreeplus.com&app_name=WatchFree%2B%20Web&ip=52.155.39.79&ap=0&ad_pos=7&skip=0&mute=0&placement=1&content_id=96Station_9993058&content_genre=crime&content_livestream=1&coppa=0&us_privacy=1YNN",
     "description": "Evidence and interviews with experts help solve real crimes, disease outbreaks and accidents around the world."
@@ -372,7 +372,7 @@
     "id": "3942201279",
     "slug": "jail",
     "name": "JAIL",
-    "logo": "https://images.vizio.com/api/imageid/1640600389/320/180?quality=80",
+    "logo": "https://images.vizio.com/api/imageid/1640600389/320/180?quality=80&scale=1.0",
     "url": "https://www.watchfreeplus.com/live-tv-channels/3942201279/jail",
     "stream": "https://4d382096a253412bbea5672515de1ec7.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/Vizio_Jail/playlist.m3u8?ads.wurl_channel=1201&ads.wurl_name=Jail&ads.coppa=0&ads.psid=4a4c82d5-3e1a-4617-bdc9-e19c52c2730f&ads.targetopt=0&ads.us_privacy=1YNN&ads.ifa_type=ppid&ads.lmt=0&ads.app_bundle=www.watchfreeplus.com&ads.app_name=WatchFree%2B%20Web&ads.url=www.watchfreeplus.com&ads.w=1400&ads.h=900&ads.device_make=chrome&ads.vizdartoken=eyJhdWQiOiI5OCIsIndmcGNpZCI6Mzk0MjIwMTI3MH0&ifa=4a4c82d5-3e1a-4617-bdc9-e19c52c2730f&ifa_type=ppid&lmt=0&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_make=chrome&device_model=Linux&language=en-US&w=1400&h=900&app_bundle=www.watchfreeplus.com&app_name=WatchFree%2B%20Web&ip=52.155.39.79&ap=0&ad_pos=7&skip=0&mute=0&placement=1&content_id=98wurl_langleyproductions_jail_1&content_livestream=1&coppa=0&us_privacy=1YNN",
     "description": "JAIL gives viewers a front row seat as recently arrested suspects face entry into the criminal justice system."
@@ -381,7 +381,7 @@
     "id": "4679562530",
     "slug": "tv-one-crime-justice",
     "name": "TV One Crime & Justice",
-    "logo": "https://images.vizio.com/api/imageid/1736168251/320/180?quality=80",
+    "logo": "https://images.vizio.com/api/imageid/1736168251/320/180?quality=80&scale=1.0",
     "url": "https://www.watchfreeplus.com/live-tv-channels/4679562530/tv-one-crime-justice",
     "stream": "https://7c2bd3bc.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fVFZPbmVDcmltZUp1c3RpY2VfSExT/playlist.m3u8?ads.wurl_channel=2117&ads.wurl_name=TVOneCrime%26Justice&ads.coppa=0&ads.psid=4a4c82d5-3e1a-4617-bdc9-e19c52c2730f&ads.targetopt=0&ads.us_privacy=1YNN&ads.ifa_type=ppid&ads.lmt=0&ads.app_bundle=www.watchfreeplus.com&ads.app_name=WatchFree%2B%20Web&ads.url=www.watchfreeplus.com&ads.w=1400&ads.h=900&ads.device_make=chrome&ads.vizdartoken=eyJhdWQiOiI5OCIsIndmcGNpZCI6NDY3OTU2MjUyM30&ifa=4a4c82d5-3e1a-4617-bdc9-e19c52c2730f&ifa_type=ppid&lmt=0&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_make=chrome&device_model=Linux&language=en-US&w=1400&h=900&app_bundle=www.watchfreeplus.com&app_name=WatchFree%2B%20Web&ip=52.155.39.79&ap=0&ad_pos=7&skip=0&mute=0&placement=1&content_id=98wurl_tv_one_llc_tvonecrimejustice_1&content_livestream=1&coppa=0&us_privacy=1YNN",
     "description": "Gripping True Crime original movies and series based on true stories ripped from the headlines."
@@ -390,7 +390,7 @@
     "id": "4615196220",
     "slug": "i-almost-got-away-with-it",
     "name": "I (Almost) Got Away With It",
-    "logo": "https://images.vizio.com/api/imageid/1736157980/320/180?quality=80",
+    "logo": "https://images.vizio.com/api/imageid/1736157980/320/180?quality=80&scale=1.0",
     "url": "https://www.watchfreeplus.com/live-tv-channels/4615196220/i-almost-got-away-with-it",
     "stream": "https://amg00136-wbd-amg00136c68-vizio-us-9168.playouts.now.amagi.tv/playlist/amg00136-warnerbrothersdiscovery-ialmostgotawaywithit-vizious/playlist.m3u8?app_name=WatchFree%2B%20Web&app_bundle=www.watchfreeplus.com&url=www.watchfreeplus.com&ifa_type=ppid&lmt=0&dnt=0&did=4a4c82d5-3e1a-4617-bdc9-e19c52c2730f&us_privacy=1YNN&coppa=0&skip=0&device_make=chrome&w=1400&h=900&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6NDYwODIzMTkxNn0&ifa=4a4c82d5-3e1a-4617-bdc9-e19c52c2730f&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_model=Linux&language=en-US&ip=52.155.39.79&ap=0&ad_pos=7&mute=0&placement=1&content_id=93131&content_livestream=1",
     "description": "Murderers, drug dealers, bank robbers or jail escapees. The stories are different, but the motive is always the same: to stay out of prison."
@@ -399,7 +399,7 @@
     "id": "3805717139",
     "slug": "court-tv",
     "name": "Court TV",
-    "logo": "https://images.vizio.com/api/imageid/1646281501/320/180?quality=80",
+    "logo": "https://images.vizio.com/api/imageid/1646281501/320/180?quality=80&scale=1.0",
     "url": "https://www.watchfreeplus.com/live-tv-channels/3805717139/court-tv",
     "stream": "https://wurllawnewz.global.transmit.live/hls/6a5e9b69d8950f7f33594d41/v1/scripps_courttv_2/vizio_us/latest/main/hls/playlist.m3u8?wurl_channel=1096&wurl_name=CourtTV&coppa=0&rdid=af9e91fa-aafa-48e3-b1ce-0dc10545c6dd&dnt=0&pr=1YNN&ifatype=ppid&lmt=0&bundleid=www.watchfreeplus.com&appname=WatchFree%2B%20Web&domain=www.watchfreeplus.com&w=1400&h=900&make=chrome&ads.vizdartoken=eyJhdWQiOiI5OCIsIndmcGNpZCI6MzgwNTcxNjk3Nn0&ifa=af9e91fa-aafa-48e3-b1ce-0dc10545c6dd&ifa_type=ppid&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_make=chrome&device_model=Linux&language=en-US&app_bundle=www.watchfreeplus.com&app_name=WatchFree%2B%20Web&ip=20.49.62.195&ap=0&ad_pos=7&skip=0&mute=0&placement=1&content_id=98wurl_scripps_courttv_2&content_livestream=1&us_privacy=1YNN",
     "description": "Court TV is devoted to live gavel-to-gavel coverage, in-depth legal reporting and expert analysis of the nation's most important and compelling trials."
@@ -408,7 +408,7 @@
     "id": "3284810511",
     "slug": "unsolved-mysteries",
     "name": "Unsolved Mysteries",
-    "logo": "https://images.vizio.com/api/imageid/1646848067/320/180?quality=80",
+    "logo": "https://images.vizio.com/api/imageid/1646848067/320/180?quality=80&scale=1.0",
     "url": "https://www.watchfreeplus.com/live-tv-channels/3284810511/unsolved-mysteries",
     "stream": "https://dp86zvvitxks3.cloudfront.net/10901/88885541/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=88885541&ads.xumo_streamId=88885541&ads.channelId=88885541&ads.supply_id=10254&withResolution=true&ads.csid=viziowatchfree_us_filmriseunsolvedmysteries_ssai&ads.caid=FilmRiseCA&ads._fw_coppa=0&ads._fw_content_category=IAB1-7&ads._fw_content_genre=Entertainment%2CCrime%2CSM%2CGV&ads._fw_content_language=en&ads._fw_content_rating=tv-pg&ads._fw_h_x_country=US&ads.xumo_contentId=1082&ads.xumo_contentName=FilmRiseCA&ads.xumo_providerId=1082&ads.xumo_providerName=FilmRiseCA&ads.xumo_channelName=FilmRiseCA&ads._fw_content_programmer_brand=FilmRiseCA&ads.xumo_adsystem=mediatailor&ads.tpcl=MIDROLL&ads.channelName=FilmRiseCA&ads.xumo_imdb_genre=&ads.amznslotId=&ads.xumo_platform=viziowatchfree&ads._fw_player_width=1400&ads._fw_player_height=900&ads._fw_is_lat=0&ads._fw_us_privacy=1YNN&ads._fw_app_bundle=www.watchfreeplus.com&ads._fw_deviceMake=chrome&ads._fw_device_model=Linux&ads.domain=www.watchfreeplus.com&ads.appName=WatchFree%2B%20Web&ads.xumo_ifa=4a4c82d5-3e1a-4617-bdc9-e19c52c2730f&ads.xumo_ifaType=ppid&ads.vizdartoken=eyJhdWQiOiI5NiIsIndmcGNpZCI6MzI2MzQ4OTI4MX0&ifa=4a4c82d5-3e1a-4617-bdc9-e19c52c2730f&ifa_type=ppid&lmt=0&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_make=chrome&device_model=Linux&language=en-US&w=1400&h=900&app_bundle=www.watchfreeplus.com&app_name=WatchFree%2B%20Web&ip=52.155.39.79&ap=0&ad_pos=7&skip=0&mute=0&placement=1&content_id=96Station_9993057&content_genre=mystery&content_livestream=1&coppa=0&us_privacy=1YNN",
     "description": "Join Robert Stack in a never-ending marathon of UNSOLVED MYSTERIES. This series covers crimes, tales of lost love, unexplained history and paranormal events."
@@ -417,7 +417,7 @@
     "id": "4290948251",
     "slug": "dog-the-bounty-hunter",
     "name": "Dog the Bounty Hunter",
-    "logo": "https://images.vizio.com/api/imageid/1736242027/320/180?quality=80",
+    "logo": "https://images.vizio.com/api/imageid/1736242027/320/180?quality=80&scale=1.0",
     "url": "https://www.watchfreeplus.com/live-tv-channels/4290948251/dog-the-bounty-hunter",
     "stream": "https://amg00276-amg00276c10-vizio-us-4062.playouts.now.amagi.tv/playlist/amg00276-aetelevisionnetworksfast-dogthebountyhunter-vizious/playlist.m3u8?did=fcbc3b2d-0543-4b84-8beb-e95c383c3998&us_privacy=1YNN&ifa_type=ppid&lmt=0&app_name=WatchFree%2B%20Web&app_bundle=www.watchfreeplus.com&url=www.watchfreeplus.com&dnt=0&coppa=0&device_make=chrome&w=1400&h=900&skip=0&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6NDI4NzUyMjkwM30&ifa=fcbc3b2d-0543-4b84-8beb-e95c383c3998&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_model=Linux&language=en-US&ip=20.29.29.16&ap=0&ad_pos=7&mute=0&placement=1&content_id=93DOTBH&content_livestream=1",
     "description": "The iconic series that turned Duane \u201cDog\u201d Chapman into a household name. Follow \u201cDog\u201d and his crew as they track down fugitives who\u2019ve jumped bail."
@@ -426,7 +426,7 @@
     "id": "4160248642",
     "slug": "living-with-evil",
     "name": "Living with Evil",
-    "logo": "https://images.vizio.com/api/imageid/1668843938/320/180?quality=80",
+    "logo": "https://images.vizio.com/api/imageid/1668843938/320/180?quality=80&scale=1.0",
     "url": "https://www.watchfreeplus.com/live-tv-channels/4160248642/living-with-evil",
     "stream": "https://amg00136-wbd-amg00136c25-vizio-us-1807.playouts.now.amagi.tv/playlist/amg00136-warnerbrothersdiscovery-warnerbrostvlivingwithevil-vizious/playlist.m3u8?did=4a4c82d5-3e1a-4617-bdc9-e19c52c2730f&us_privacy=1YNN&ifa_type=ppid&lmt=0&app_name=WatchFree%2B%20Web&app_bundle=www.watchfreeplus.com&url=www.watchfreeplus.com&dnt=0&coppa=0&device_make=chrome&w=1400&h=900&skip=0&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6NDE1ODI0NjQyMX0&ifa=4a4c82d5-3e1a-4617-bdc9-e19c52c2730f&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_model=Linux&language=en-US&ip=52.155.39.79&ap=0&ad_pos=7&mute=0&placement=1&content_id=93WBTV141&content_livestream=1",
     "description": "Explore shocking stories of death and deceit that prove danger can lie where you least expect it."
@@ -435,7 +435,7 @@
     "id": "4160248639",
     "slug": "love-kills",
     "name": "Love Kills",
-    "logo": "https://images.vizio.com/api/imageid/1709054566/320/180?quality=80",
+    "logo": "https://images.vizio.com/api/imageid/1709054566/320/180?quality=80&scale=1.0",
     "url": "https://www.watchfreeplus.com/live-tv-channels/4160248639/love-kills",
     "stream": "https://amg00136-wbd-amg00136c21-vizio-us-1804.playouts.now.amagi.tv/playlist/amg00136-warnerbrothersdiscovery-warnerbrostvlovekills-vizious/playlist.m3u8?did=4a4c82d5-3e1a-4617-bdc9-e19c52c2730f&us_privacy=1YNN&ifa_type=ppid&lmt=0&app_name=WatchFree%2B%20Web&app_bundle=www.watchfreeplus.com&url=www.watchfreeplus.com&dnt=0&coppa=0&device_make=chrome&w=1400&h=900&skip=0&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6NDE1ODI0NjQxOH0&ifa=4a4c82d5-3e1a-4617-bdc9-e19c52c2730f&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_model=Linux&language=en-US&ip=52.155.39.79&ap=0&ad_pos=7&mute=0&placement=1&content_id=93WBTV133&content_livestream=1",
     "description": "Uncover the sinister side of the search for love with stories of revenge, betrayal, cults and romance gone wrong."
@@ -444,7 +444,7 @@
     "id": "4055997987",
     "slug": "worlds-most-evil-killers",
     "name": "World's Most Evil Killers",
-    "logo": "https://images.vizio.com/api/imageid/1647341830/320/180?quality=80",
+    "logo": "https://images.vizio.com/api/imageid/1647341830/320/180?quality=80&scale=1.0",
     "url": "https://www.watchfreeplus.com/live-tv-channels/4055997987/worlds-most-evil-killers",
     "stream": "https://dp86zvvitxks3.cloudfront.net/10901/88885565/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=88885565&ads.xumo_streamId=88885565&ads.channelId=88885565&ads.supply_id=10332&withResolution=true&ads.csid=viziowatchfree_us_worldsmostevilkillers_ssai&ads.caid=WorldsMostEvilKillers&ads._fw_coppa=0&ads._fw_content_category=IAB1-7&ads._fw_content_genre=Entertainment%2CCrime%2CSM%2CGV&ads._fw_content_language=en&ads._fw_content_rating=tv-14&ads._fw_h_x_country=US&ads.xumo_contentId=260&ads.xumo_contentName=WorldsMostEvilKillers&ads.xumo_providerId=260&ads.xumo_providerName=FilmRise&ads.xumo_channelName=WorldsMostEvilKillers&ads._fw_content_programmer_brand=WorldsMostEvilKillers&ads.xumo_adsystem=mediatailor&ads.tpcl=MIDROLL&ads.channelName=WorldsMostEvilKillers&ads.xumo_imdb_genre=&ads.amznslotId=&ads.xumo_platform=viziowatchfree&ads._fw_player_width=1400&ads._fw_player_height=900&ads._fw_is_lat=0&ads._fw_us_privacy=1YNN&ads._fw_app_bundle=www.watchfreeplus.com&ads._fw_deviceMake=chrome&ads._fw_device_model=Linux&ads.domain=www.watchfreeplus.com&ads.appName=WatchFree%2B%20Web&ads.xumo_ifa=4a4c82d5-3e1a-4617-bdc9-e19c52c2730f&ads.xumo_ifaType=ppid&ads.vizdartoken=eyJhdWQiOiI5NiIsIndmcGNpZCI6NDA0MDMwMjk3OX0&ifa=4a4c82d5-3e1a-4617-bdc9-e19c52c2730f&ifa_type=ppid&lmt=0&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_make=chrome&device_model=Linux&language=en-US&w=1400&h=900&app_bundle=www.watchfreeplus.com&app_name=WatchFree%2B%20Web&ip=52.155.39.79&ap=0&ad_pos=7&skip=0&mute=0&placement=1&content_id=96Station_88885565&content_livestream=1&coppa=0&us_privacy=1YNN",
     "description": "A whole channel dedicated to the lives and crimes of some of the World's Most Evil Killers like Jeffrey Dahmer, Richard Ramirez, Dorothea Puente and more."
@@ -453,7 +453,7 @@
     "id": "4160248635",
     "slug": "chasing-criminals",
     "name": "Chasing Criminals",
-    "logo": "https://images.vizio.com/api/imageid/1709052441/320/180?quality=80",
+    "logo": "https://images.vizio.com/api/imageid/1709052441/320/180?quality=80&scale=1.0",
     "url": "https://www.watchfreeplus.com/live-tv-channels/4160248635/chasing-criminals",
     "stream": "https://amg00136-wbd-amg00136c17-vizio-us-1800.playouts.now.amagi.tv/playlist/amg00136-warnerbrothersdiscovery-warnerbrostvchasingcriminals-vizious/playlist.m3u8?did=4a4c82d5-3e1a-4617-bdc9-e19c52c2730f&us_privacy=1YNN&ifa_type=ppid&lmt=0&app_name=WatchFree%2B%20Web&app_bundle=www.watchfreeplus.com&url=www.watchfreeplus.com&dnt=0&coppa=0&device_make=chrome&w=1400&h=900&skip=0&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6NDE1ODI0NjQxNH0&ifa=4a4c82d5-3e1a-4617-bdc9-e19c52c2730f&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_model=Linux&language=en-US&ip=52.155.39.79&ap=0&ad_pos=7&mute=0&placement=1&content_id=93WBTV120&content_livestream=1",
     "description": "Follow along as police officers, survivors, and those left behind search for justice in the aftermath of devastating crimes"
@@ -462,7 +462,7 @@
     "id": "4586339185",
     "slug": "lawcrime",
     "name": "Law&Crime",
-    "logo": "https://images.vizio.com/api/imageid/1735716959/320/180?quality=80",
+    "logo": "https://images.vizio.com/api/imageid/1735716959/320/180?quality=80&scale=1.0",
     "url": "https://www.watchfreeplus.com/live-tv-channels/4586339185/lawcrime",
     "stream": "https://d7fab335.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fTGF3YW5kQ3JpbWUtMV9ITFM/playlist-absolute_scte_v2.m3u8?ads.wurl_channel=226&ads.wurl_name=LawandCrime&ads.coppa=0&ads.psid=4a4c82d5-3e1a-4617-bdc9-e19c52c2730f&ads.targetopt=0&ads.us_privacy=1YNN&ads.ifa_type=ppid&ads.lmt=0&ads.app_bundle=www.watchfreeplus.com&ads.app_name=WatchFree%2B%20Web&ads.url=www.watchfreeplus.com&ads.w=1400&ads.h=900&ads.device_make=chrome&ads.vizdartoken=eyJhdWQiOiI5OCIsIndmcGNpZCI6NDY3NjIzNDU0Nn0&ifa=4a4c82d5-3e1a-4617-bdc9-e19c52c2730f&ifa_type=ppid&lmt=0&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_make=chrome&device_model=Linux&language=en-US&w=1400&h=900&app_bundle=www.watchfreeplus.com&app_name=WatchFree%2B%20Web&ip=52.155.39.79&ap=0&ad_pos=7&skip=0&mute=0&placement=1&content_id=98wurl_lawandcrime_lawandcrime_1&content_livestream=1&coppa=0&us_privacy=1YNN",
     "description": "Law&Crime offers an inside look at the world of law enforcement, featuring bodycam footage and original true crime programming."
@@ -471,7 +471,7 @@
     "id": "3103581903",
     "slug": "filmrise-true-crime",
     "name": "FilmRise True Crime",
-    "logo": "https://images.vizio.com/api/imageid/1736242689/320/180?quality=80",
+    "logo": "https://images.vizio.com/api/imageid/1736242689/320/180?quality=80&scale=1.0",
     "url": "https://www.watchfreeplus.com/live-tv-channels/3103581903/filmrise-true-crime",
     "stream": "https://dp86zvvitxks3.cloudfront.net/10901/88885510/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=88885510&ads.xumo_streamId=88885510&ads.channelId=88885510&ads.supply_id=10292&withResolution=true&ads.csid=viziowatchfree_us_filmrisetruecrime_ssai&ads.caid=FilmRiseTrueCrime&ads._fw_coppa=0&ads._fw_content_category=IAB1-7&ads._fw_content_genre=Entertainment%2CCrime%2CSM%2CGV&ads._fw_content_language=en&ads._fw_content_rating=tv-14&ads._fw_h_x_country=US&ads.xumo_contentId=260&ads.xumo_contentName=FilmRiseTrueCrime&ads.xumo_providerId=260&ads.xumo_providerName=FilmRise&ads.xumo_channelName=FilmRiseTrueCrime&ads._fw_content_programmer_brand=FilmRiseTrueCrime&ads.xumo_adsystem=mediatailor&ads.tpcl=MIDROLL&ads.channelName=FilmRiseTrueCrime&ads.xumo_imdb_genre=&ads.amznslotId=&ads.xumo_platform=viziowatchfree&ads._fw_player_width=1400&ads._fw_player_height=900&ads._fw_is_lat=0&ads._fw_us_privacy=1YNN&ads._fw_app_bundle=www.watchfreeplus.com&ads._fw_deviceMake=chrome&ads._fw_device_model=Linux&ads.domain=www.watchfreeplus.com&ads.appName=WatchFree%2B%20Web&ads.xumo_ifa=4a4c82d5-3e1a-4617-bdc9-e19c52c2730f&ads.xumo_ifaType=ppid&ads.vizdartoken=eyJhdWQiOiI5NiIsIndmcGNpZCI6MjkyMDk1NjY0NX0&ifa=4a4c82d5-3e1a-4617-bdc9-e19c52c2730f&ifa_type=ppid&lmt=0&user_agent=Mozilla%2F5.0%20%28X11%3B%20Linux%20x86_64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F124.0.0.0%20Safari%2F537.36&device_make=chrome&device_model=Linux&language=en-US&w=1400&h=900&app_bundle=www.watchfreeplus.com&app_name=WatchFree%2B%20Web&ip=52.155.39.79&ap=0&ad_pos=7&skip=0&mute=0&placement=1&content_id=96Station_9993023&content_livestream=1&coppa=0&us_privacy=1YNN",
     "description": "Classic true crime shows from the mysterious to the ridiculous."
